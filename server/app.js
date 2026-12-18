@@ -61,7 +61,7 @@ function errorPage(status, message) {
   h1{font-size:44px;line-height:1.1;margin:0 0 10px;letter-spacing:-.02em}
   p{color:#555;margin:0 0 22px}
   a{display:inline-block;padding:12px 22px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-weight:500}
-  a:hover{background:#D4AF37}
+  a:hover{background:#C2410C}
 </style>
 </head>
 <body>

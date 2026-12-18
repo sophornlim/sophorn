@@ -276,7 +276,7 @@ export default function Home({ content, lang, t }) {
               const mail = mailtoHref(r.email);
               return (
                 <article key={r.id ?? i} className="ref rv flex flex-col rounded-[1.15rem] border border-[var(--line)] bg-white/60 p-[1.4rem]" style={{ "--sd": `${Math.min(i, 6) * 70}ms` }}>
-                  <div className="avatar mb-4 grid size-12 place-items-center rounded-full border border-[rgba(212,175,55,.55)] bg-[rgba(212,175,55,.16)] font-display text-[.9rem] font-medium text-[var(--brassd)]" aria-hidden="true">
+                  <div className="avatar mb-4 grid size-12 place-items-center rounded-full border border-[rgba(194,65,12,.55)] bg-[rgba(194,65,12,.16)] font-display text-[.9rem] font-medium text-[var(--brassd)]" aria-hidden="true">
                     {initialsFrom(r.name, r.initials)}
                   </div>
                   <h3 className="m-0 mb-1 font-display text-[1.05rem] font-medium tracking-[-.01em]">{r.name}</h3>

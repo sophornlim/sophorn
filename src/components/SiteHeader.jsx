@@ -404,7 +404,7 @@ export default function SiteHeader({ lang, page, t }) {
             aria-label="ភាសាខ្មែរ"
             title="ភាសាខ្មែរ"
             aria-pressed={lang === "km"}
-            className="grid h-[1.65rem] w-[2.05rem] cursor-pointer place-items-center rounded-full border-0 bg-transparent p-0 opacity-40 transition duration-200 hover:-translate-y-px hover:opacity-80 aria-pressed:opacity-100 aria-pressed:shadow-[0_0_0_2px_rgba(212,175,55,.65)] max-[1320px]:min-[961px]:w-[1.9rem]"
+            className="grid h-[1.65rem] w-[2.05rem] cursor-pointer place-items-center rounded-full border-0 bg-transparent p-0 opacity-40 transition duration-200 hover:-translate-y-px hover:opacity-80 aria-pressed:opacity-100 aria-pressed:shadow-[0_0_0_2px_rgba(194,65,12,.65)] max-[1320px]:min-[961px]:w-[1.9rem]"
             onClick={() => switchLang("km")}
           >
             <svg viewBox="0 0 30 20" aria-hidden="true" className="block h-[1.05rem] w-[1.55rem] overflow-hidden rounded-[.18rem] shadow-[0_0_0_1px_rgba(0,0,0,.1)]">
@@ -423,7 +423,7 @@ export default function SiteHeader({ lang, page, t }) {
             aria-label="English"
             title="English"
             aria-pressed={lang === "en"}
-            className="grid h-[1.65rem] w-[2.05rem] cursor-pointer place-items-center rounded-full border-0 bg-transparent p-0 opacity-40 transition duration-200 hover:-translate-y-px hover:opacity-80 aria-pressed:opacity-100 aria-pressed:shadow-[0_0_0_2px_rgba(212,175,55,.65)] max-[1320px]:min-[961px]:w-[1.9rem]"
+            className="grid h-[1.65rem] w-[2.05rem] cursor-pointer place-items-center rounded-full border-0 bg-transparent p-0 opacity-40 transition duration-200 hover:-translate-y-px hover:opacity-80 aria-pressed:opacity-100 aria-pressed:shadow-[0_0_0_2px_rgba(194,65,12,.65)] max-[1320px]:min-[961px]:w-[1.9rem]"
             onClick={() => switchLang("en")}
           >
             <svg viewBox="0 0 60 40" aria-hidden="true" className="block h-[1.05rem] w-[1.55rem] overflow-hidden rounded-[.18rem] shadow-[0_0_0_1px_rgba(0,0,0,.1)]">
