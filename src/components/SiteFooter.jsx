@@ -72,7 +72,7 @@ export default function SiteFooter({ content, homePrefix = "", t }) {
   ];
 
   return (
-    <footer className="foot relative z-[2] bg-[rgba(247,244,236,.78)] px-[clamp(1.25rem,5vw,5rem)] pt-14 pb-10 backdrop-blur-[10px]" id="contact">
+    <footer className="foot relative z-[2] bg-[rgba(244,233,216,.82)] px-[clamp(1.25rem,5vw,5rem)] pt-14 pb-10 backdrop-blur-[10px]" id="contact">
       <div className="wrap full">
         <div className="cols grid grid-cols-4 gap-8 text-[.95rem] text-[var(--steel)] max-[960px]:grid-cols-2 max-[560px]:grid-cols-1">
           {cols.map((col, i) => (

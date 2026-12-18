@@ -331,7 +331,7 @@ export default function SiteHeader({ lang, page, t }) {
     "whitespace-nowrap text-[.95rem] font-normal text-[var(--brand)] no-underline transition-colors hover:text-[var(--brand)] max-[1320px]:min-[961px]:text-[.79rem] max-[960px]:text-[.9rem]";
 
   return (
-    <header className="nav fixed inset-x-0 top-0 z-10 flex items-center justify-between gap-4 border-b border-black/5 bg-white px-[clamp(1.25rem,5vw,5rem)] pt-[calc(env(safe-area-inset-top,0px)+.5rem)] pb-2 backdrop-blur-xl backdrop-saturate-150 max-[1320px]:min-[961px]:px-4 max-[960px]:flex-wrap max-[960px]:gap-y-[.55rem]">
+    <header className="nav fixed inset-x-0 top-0 z-10 flex items-center justify-between gap-4 border-b border-black/5 bg-[var(--void)] px-[clamp(1.25rem,5vw,5rem)] pt-[calc(env(safe-area-inset-top,0px)+.5rem)] pb-2 backdrop-blur-xl backdrop-saturate-150 max-[1320px]:min-[961px]:px-4 max-[960px]:flex-wrap max-[960px]:gap-y-[.55rem]">
       <a
         ref={brandRef}
         className={`brand flex items-center gap-[.6rem] no-underline ${dragging ? "is-dragging" : ""}`}

@@ -33,7 +33,7 @@
 
 /* ---------- tokens + base ---------- */
 :root {
-  --void: #F7F4EC; --silver: #F7F4EC; --ink: #ffffff; --brass: #D4AF37; --brassd: #D4AF37;
+  --void: #F4E9D8; --silver: #F4E9D8; --ink: #ffffff; --brass: #D4AF37; --brassd: #D4AF37;
   --brand: #D4AF37; --steel: #000000; --bone: #000000; --line: rgba(0, 0, 0, .14);
   --fd: "Ubuntu", sans-serif; --fb: "Ubuntu", sans-serif;
   color-scheme: light; box-sizing: border-box;
@@ -67,7 +67,7 @@
   /* ---------- buttons ---------- */
   .btn { display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.5rem; border-radius: 999px; background: var(--brand); color: #f5f5f7; font: 600 .95rem var(--fb); border: 1px solid var(--brand); text-decoration: none; cursor: pointer; transition: transform .2s, background .2s; }
   .btn:hover { transform: translateY(-2px); background: #D4AF37; filter: brightness(.94); }
-  .btn.ghost { background: rgba(247, 244, 236, .78); color: var(--bone); border-color: rgba(0, 0, 0, .3); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .btn.ghost { background: rgba(244, 233, 216, .82); color: var(--bone); border-color: rgba(0, 0, 0, .3); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
   .btn.ghost:hover { background: rgba(255, 255, 255, .92); }
   .eyebrow { letter-spacing: .14em; }
   .eyebrow a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(212, 175, 55, .55); padding-bottom: 1px; transition: border-color .2s, color .2s; }

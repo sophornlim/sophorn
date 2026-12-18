@@ -87,7 +87,7 @@
   position: sticky; top: 0; z-index: 30;
   display: flex; align-items: center; gap: 12px;
   padding: 0 28px; height: 62px;
-  background: rgba(247, 244, 236, 0.9); backdrop-filter: blur(10px);
+  background: rgba(244, 233, 216, 0.9); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
 .menu-toggle { display: none; }
@@ -449,7 +449,7 @@ html.admin-dark .badge { background: #2c261c; color: #c9bda4; }
 
 
 /* ---------- light sidebar — matches website top bar (#ffffff) ---------- */
-html:not(.admin-dark) .sidebar { background: #ffffff; color: #1d1d1f; border-right: 1px solid var(--line); }
+html:not(.admin-dark) .sidebar { background: var(--bg); color: #1d1d1f; border-right: 1px solid var(--line); }
 html:not(.admin-dark) .side-brand strong { color: #1d1d1f; }
 html:not(.admin-dark) .side-brand span { color: #6e6e73; }
 html:not(.admin-dark) .nav-label { color: #8a8580; }
