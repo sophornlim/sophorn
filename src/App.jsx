@@ -116,7 +116,7 @@ export default function App() {
 
   if (error) {
     return (
-      <div className="grid min-h-screen place-items-center bg-[#f5f5f7] p-6 text-center">
+      <div className="grid min-h-screen place-items-center bg-[var(--void)] p-6 text-center">
         <div>
           <p className="mb-5 text-black/70">{error}</p>
           <button
@@ -137,7 +137,7 @@ export default function App() {
 
   if (!content) {
     return (
-      <div className="grid min-h-screen place-items-center bg-[#f5f5f7]" role="status" aria-live="polite">
+      <div className="grid min-h-screen place-items-center bg-[var(--void)]" role="status" aria-live="polite">
         <span className="inline-block size-8 animate-spin rounded-full border-2 border-black/15 border-t-[var(--brass)]" aria-label="Loading" />
       </div>
     );
