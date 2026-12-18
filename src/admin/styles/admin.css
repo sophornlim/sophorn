@@ -7,7 +7,7 @@
 @font-face { font-family: "AKbalthom KhmerLight"; src: url("/fonts/AKBalthom%20KhmerLight.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
 
 :root {
-  --bg: #F4E9D8;
+  --bg: #FFFAFA;
   --panel: #ffffff;
   --ink: #1b1915;
   --muted: #6f6a61;
@@ -318,7 +318,7 @@ input[type="number"] { max-width: 100%; }
 .login-shell { min-height: 100vh; }
 .login-page { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); }
 .login-art {
-  background: radial-gradient(circle at 20% 15%, #FBF6EB, var(--bg) 72%);
+  background: radial-gradient(circle at 20% 15%, #FFFDFD, var(--bg) 72%);
   color: var(--ink);
   padding: 44px 48px;
   display: flex; flex-direction: column; justify-content: space-between; gap: 36px;
