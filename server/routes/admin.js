@@ -463,6 +463,14 @@ function validateBlobUploadPath(pathname) {
   }
 }
 
+function safeBlobErrorMessage(error) {
+  return String(error?.message || error?.name || "Unknown Blob error")
+    .replace(/Bearer\s+\S+/gi, "Bearer [redacted]")
+    .replace(/vercel_blob_[^\s"',]+/gi, "[redacted]")
+    .replace(/[\r\n]+/g, " ")
+    .slice(0, 240);
+}
+
 router.get("/media/upload/config", asyncHandler(async (_req, res) => {
   const authMode = getBlobUploadAuthMode();
   res.json({
@@ -479,29 +487,37 @@ router.post("/media/upload/token", asyncHandler(async (req, res) => {
   }
 
   const allowedContentTypes = [...ALLOWED_IMAGE_TYPES.keys()];
-  const response = await handleUploadPresigned({
-    body: req.body,
-    request: req,
-    webhookPublicKey: uploadWebhookPublicKey,
-    getSignedToken: async (pathname) => {
-      validateBlobUploadPath(pathname);
-      const token = await issueSignedToken({
-        pathname,
-        operations: ["put"],
-        allowedContentTypes,
-        maximumSizeInBytes: MAX_IMAGE_SIZE,
-        validUntil: Date.now() + 10 * 60 * 1000,
-      });
-      return {
-        token,
-        urlOptions: {
+  let response;
+  try {
+    response = await handleUploadPresigned({
+      body: req.body,
+      request: req,
+      webhookPublicKey: uploadWebhookPublicKey,
+      getSignedToken: async (pathname) => {
+        validateBlobUploadPath(pathname);
+        const token = await issueSignedToken({
+          pathname,
+          operations: ["put"],
           allowedContentTypes,
           maximumSizeInBytes: MAX_IMAGE_SIZE,
-          validUntil: token.validUntil,
-        },
-      };
-    },
-  });
+          validUntil: Date.now() + 10 * 60 * 1000,
+        });
+        return {
+          token,
+          urlOptions: {
+            allowedContentTypes,
+            maximumSizeInBytes: MAX_IMAGE_SIZE,
+            validUntil: token.validUntil,
+          },
+        };
+      },
+    });
+  } catch (error) {
+    if (error instanceof HttpError) throw error;
+    const details = safeBlobErrorMessage(error);
+    console.error(`[blob] upload authorization failed (${error?.name || "Error"}): ${details}`);
+    return res.status(502).json({ error: `Vercel Blob could not authorize this upload: ${details}` });
+  }
   res.json(response);
 }));
 
