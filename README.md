@@ -105,7 +105,9 @@ runs on another port, set `VITE_API_TARGET` (defaults to `http://localhost:3000`
 
 Vercel deployments store uploaded media in Vercel Blob so images persist across
 deployments. In the Vercel project, create a **public** Blob store and connect it
-to the Production environment with a `BLOB_READ_WRITE_TOKEN`, then redeploy.
+to the Production environment, then redeploy. The upload route supports both
+Vercel OIDC connections and stores configured with `BLOB_READ_WRITE_TOKEN`.
+OIDC connections also need `BLOB_WEBHOOK_PUBLIC_KEY` available to the project.
 Local deployments continue to save uploads in `public/uploads`.
 
 ## Admin guide
@@ -215,14 +217,9 @@ Run schema/seed commands (`npm run seed`) locally only — never on Vercel.
 
 ### Vercel limitations
 
-- **Media uploads are local-only.** Vercel functions have a read-only,
-  ephemeral filesystem and a ~4.5 MB request body limit, so
-  `POST /api/admin/media/upload` returns HTTP 503 on Vercel. Upload images while
-  running the server locally, or use external image URLs in content fields
-  (full `https://...` URLs are accepted). Locally uploaded files live in
-  `public/uploads/` on that machine and are not served by Vercel. To enable
-  cloud uploads later, wire the upload endpoint to Vercel Blob, Cloudinary or
-  S3.
+- **Vercel media uploads use Blob storage.** The serverless filesystem is
+  ephemeral, so cloud uploads use the connected public Blob store. Local uploads
+  continue to live in `public/uploads/` on that machine.
 - Login rate limiting uses an in-memory store per serverless instance, so limits
   are approximate across instances (fine for a single-admin site).
 

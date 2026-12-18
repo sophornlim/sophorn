@@ -3,8 +3,8 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { Router } from "express";
 import multer from "multer";
-import { del as deleteBlob, head as getBlobMetadata } from "@vercel/blob";
-import { handleUpload } from "@vercel/blob/client";
+import { del as deleteBlob, head as getBlobMetadata, issueSignedToken } from "@vercel/blob";
+import { handleUpload, handleUploadPresigned } from "@vercel/blob/client";
 import { query, withTransaction, ROOT_DIR } from "../db.js";
 import { requireAuth, requireAjax } from "../lib/auth.js";
 import { asyncHandler, HttpError, toId, logActivity } from "../lib/util.js";
@@ -446,25 +446,65 @@ const ALLOWED_IMAGE_TYPES = new Map([
 const MAX_IMAGE_SIZE = 15 * 1024 * 1024;
 const PUBLIC_BLOB_HOST_SUFFIX = ".public.blob.vercel-storage.com";
 
+function getBlobUploadAuthMode() {
+  if (process.env.VERCEL_OIDC_TOKEN && process.env.BLOB_STORE_ID) return "oidc";
+  if (process.env.BLOB_READ_WRITE_TOKEN) return "read-write";
+  return null;
+}
+
+function validateBlobUploadPath(pathname) {
+  if (!pathname.startsWith("media/") || pathname.includes("..")) {
+    throw new HttpError(400, "Invalid image upload path.");
+  }
+}
+
 router.get("/media/upload/config", asyncHandler(async (_req, res) => {
+  const authMode = getBlobUploadAuthMode();
+  const oidcSetupReady = authMode !== "oidc" || Boolean(process.env.BLOB_WEBHOOK_PUBLIC_KEY);
   res.json({
     mode: localUploadsEnabled ? "local" : "vercel-blob",
-    ready: localUploadsEnabled || Boolean(process.env.BLOB_READ_WRITE_TOKEN),
+    authMode,
+    ready: localUploadsEnabled || (Boolean(authMode) && oidcSetupReady),
+    setupMessage: authMode === "oidc" && !oidcSetupReady
+      ? "Vercel Blob OIDC uploads need BLOB_WEBHOOK_PUBLIC_KEY connected to this project's Production environment."
+      : null,
   });
 }));
 
 router.post("/media/upload/token", asyncHandler(async (req, res) => {
-  if (!process.env.BLOB_READ_WRITE_TOKEN) {
+  const authMode = getBlobUploadAuthMode();
+  if (!authMode) {
     throw new HttpError(503, "Photo uploads need a Vercel Blob store connected to this project. Create a public Blob store and enable its BLOB_READ_WRITE_TOKEN, then redeploy.");
+  }
+
+  if (authMode === "oidc") {
+    if (!process.env.BLOB_WEBHOOK_PUBLIC_KEY) {
+      throw new HttpError(503, "Vercel Blob OIDC uploads need BLOB_WEBHOOK_PUBLIC_KEY connected to this project's Production environment.");
+    }
+    const response = await handleUploadPresigned({
+      body: req.body,
+      request: req,
+      getSignedToken: async (pathname) => {
+        validateBlobUploadPath(pathname);
+        const token = await issueSignedToken({
+          pathname,
+          operations: ["put"],
+          allowedContentTypes: [...ALLOWED_IMAGE_TYPES.keys()],
+          maximumSizeInBytes: MAX_IMAGE_SIZE,
+          validUntil: Date.now() + 10 * 60 * 1000,
+        });
+        return { token };
+      },
+    });
+    res.json(response);
+    return;
   }
 
   const response = await handleUpload({
     body: req.body,
     request: req,
     onBeforeGenerateToken: async (pathname) => {
-      if (!pathname.startsWith("media/") || pathname.includes("..")) {
-        throw new HttpError(400, "Invalid image upload path.");
-      }
+      validateBlobUploadPath(pathname);
       return {
         allowedContentTypes: [...ALLOWED_IMAGE_TYPES.keys()],
         maximumSizeInBytes: MAX_IMAGE_SIZE,

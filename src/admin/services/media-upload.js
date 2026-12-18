@@ -1,4 +1,4 @@
-import { upload as uploadToBlob } from "@vercel/blob/client";
+import { upload as uploadToBlob, uploadPresigned as uploadToBlobPresigned } from "@vercel/blob/client";
 import { api } from "./api.js";
 
 const MAX_IMAGE_SIZE = 15 * 1024 * 1024;
@@ -25,11 +25,18 @@ export async function uploadMediaFile(file) {
     return api.upload("/media/upload", formData);
   }
   if (!config.ready) {
-    throw new Error("Photo uploads need a public Vercel Blob store connected to this project. Add BLOB_READ_WRITE_TOKEN in Vercel Storage and redeploy.");
+    throw new Error(config.setupMessage || "Photo uploads need a public Vercel Blob store connected to this project. Add its Blob credentials in Vercel Storage and redeploy.");
   }
 
   const safeName = file.name.replace(/[\\/]/g, "_");
-  const blob = await uploadToBlob(`media/${safeName}`, file, {
+  const extensionIndex = safeName.lastIndexOf(".");
+  const uniqueName = config.authMode === "oidc"
+    ? extensionIndex > 0
+      ? `${safeName.slice(0, extensionIndex)}-${crypto.randomUUID()}${safeName.slice(extensionIndex)}`
+      : `${safeName}-${crypto.randomUUID()}`
+    : safeName;
+  const upload = config.authMode === "oidc" ? uploadToBlobPresigned : uploadToBlob;
+  const blob = await upload(`media/${uniqueName}`, file, {
     access: "public",
     contentType: file.type,
     handleUploadUrl: "/api/admin/media/upload/token",
