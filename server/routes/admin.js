@@ -3,6 +3,8 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { Router } from "express";
 import multer from "multer";
+import { del as deleteBlob, head as getBlobMetadata } from "@vercel/blob";
+import { handleUpload } from "@vercel/blob/client";
 import { query, withTransaction, ROOT_DIR } from "../db.js";
 import { requireAuth, requireAjax } from "../lib/auth.js";
 import { asyncHandler, HttpError, toId, logActivity } from "../lib/util.js";
@@ -441,6 +443,70 @@ const ALLOWED_IMAGE_TYPES = new Map([
   ["image/gif", ".gif"],
   ["image/avif", ".avif"],
 ]);
+const MAX_IMAGE_SIZE = 15 * 1024 * 1024;
+const PUBLIC_BLOB_HOST_SUFFIX = ".public.blob.vercel-storage.com";
+
+router.get("/media/upload/config", asyncHandler(async (_req, res) => {
+  res.json({
+    mode: localUploadsEnabled ? "local" : "vercel-blob",
+    ready: localUploadsEnabled || Boolean(process.env.BLOB_READ_WRITE_TOKEN),
+  });
+}));
+
+router.post("/media/upload/token", asyncHandler(async (req, res) => {
+  if (!process.env.BLOB_READ_WRITE_TOKEN) {
+    throw new HttpError(503, "Photo uploads need a Vercel Blob store connected to this project. Create a public Blob store and enable its BLOB_READ_WRITE_TOKEN, then redeploy.");
+  }
+
+  const response = await handleUpload({
+    body: req.body,
+    request: req,
+    onBeforeGenerateToken: async (pathname) => {
+      if (!pathname.startsWith("media/") || pathname.includes("..")) {
+        throw new HttpError(400, "Invalid image upload path.");
+      }
+      return {
+        allowedContentTypes: [...ALLOWED_IMAGE_TYPES.keys()],
+        maximumSizeInBytes: MAX_IMAGE_SIZE,
+        addRandomSuffix: true,
+      };
+    },
+  });
+  res.json(response);
+}));
+
+router.post("/media/upload/register", asyncHandler(async (req, res) => {
+  const pathname = String(req.body?.pathname || "");
+  const rawUrl = String(req.body?.url || "");
+  const originalName = String(req.body?.originalName || "").replace(/[\x00-\x1f]/g, "").slice(0, 200);
+  let url;
+  try {
+    url = new URL(rawUrl);
+  } catch (_) {
+    throw new HttpError(400, "Invalid image URL.");
+  }
+  if (
+    url.protocol !== "https:" ||
+    !url.hostname.endsWith(PUBLIC_BLOB_HOST_SUFFIX) ||
+    !pathname.startsWith("media/") ||
+    pathname.includes("..")
+  ) {
+    throw new HttpError(400, "Image must be uploaded to this project's public Vercel Blob store.");
+  }
+
+  const blob = await getBlobMetadata(url.href);
+  if (blob.pathname !== pathname || blob.size > MAX_IMAGE_SIZE || !ALLOWED_IMAGE_TYPES.has(blob.contentType)) {
+    throw new HttpError(400, "The uploaded file is not an allowed image or exceeds 15 MB.");
+  }
+
+  const inserted = await query(
+    `insert into media (filename, original_name, url, mime_type, size_bytes, uploaded_by)
+     values ($1, $2, $3, $4, $5, $6) returning *`,
+    [blob.pathname, originalName || path.basename(blob.pathname), blob.url, blob.contentType, blob.size, req.admin.id]
+  );
+  await logActivity(req.admin.id, "upload", "media", inserted.rows[0].id, `Uploaded image “${originalName || path.basename(blob.pathname)}”`);
+  res.status(201).json(inserted.rows[0]);
+}));
 
 const upload = multer({
   storage: multer.diskStorage({
@@ -450,7 +516,7 @@ const upload = multer({
       cb(null, `${Date.now()}-${crypto.randomBytes(6).toString("hex")}${ext}`);
     },
   }),
-  limits: { fileSize: 15 * 1024 * 1024, files: 1 },
+  limits: { fileSize: MAX_IMAGE_SIZE, files: 1 },
   fileFilter: (_req, file, cb) => {
     if (!ALLOWED_IMAGE_TYPES.has(file.mimetype)) {
       return cb(new HttpError(400, "Unsupported image type. Use JPG, PNG, WebP, GIF or AVIF."));
@@ -467,7 +533,7 @@ router.get("/media", asyncHandler(async (_req, res) => {
 router.post("/media/upload", (req, res, next) => {
   if (!localUploadsEnabled) {
     return res.status(503).json({
-      error: "Image uploads are not available on this deployment yet. Upload files from a local server or use an external image URL.",
+      error: "Use the persistent Vercel Blob upload flow for this deployment.",
     });
   }
   upload.single("file")(req, res, (err) => {
@@ -496,9 +562,13 @@ router.delete("/media/:id", asyncHandler(async (req, res) => {
   const found = await query("select * from media where id = $1", [id]);
   if (!found.rowCount) throw new HttpError(404, "Media item not found.");
   const row = found.rows[0];
-  const filePath = path.resolve(uploadDir, row.filename);
-  if (filePath.startsWith(uploadDir + path.sep)) {
-    try { await fs.promises.unlink(filePath); } catch (err) { if (err.code !== "ENOENT") throw err; }
+  if (String(row.url || "").startsWith("https://") && row.filename.startsWith("media/")) {
+    await deleteBlob(row.url);
+  } else {
+    const filePath = path.resolve(uploadDir, row.filename);
+    if (filePath.startsWith(uploadDir + path.sep)) {
+      try { await fs.promises.unlink(filePath); } catch (err) { if (err.code !== "ENOENT") throw err; }
+    }
   }
   await query("delete from media where id = $1", [id]);
   await logActivity(req.admin.id, "delete", "media", id, `Deleted image “${row.original_name || row.filename}”`);

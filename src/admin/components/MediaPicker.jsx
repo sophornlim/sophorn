@@ -1,6 +1,7 @@
 /* Modal image picker backed by the media library. */
 import { useCallback, useEffect, useRef, useState } from "react";
 import { api } from "../services/api.js";
+import { uploadMediaFile } from "../services/media-upload.js";
 import { formatBytes } from "../../shared/format.js";
 import { t } from "../i18n/index.js";
 import Icon from "./Icon.jsx";
@@ -52,9 +53,7 @@ export default function MediaPickerModal({ current = "", onSelect, onClose }) {
     setUploading(true);
     setStatus(t("Uploading…"));
     try {
-      const fd = new FormData();
-      fd.append("file", file);
-      const uploaded = await api.upload("/media/upload", fd);
+      const uploaded = await uploadMediaFile(file);
       setItems((prev) => [uploaded, ...prev]);
       toast(`Uploaded “${uploaded.original_name}”`);
       setStatus("");

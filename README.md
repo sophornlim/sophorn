@@ -101,6 +101,13 @@ runs on another port, set `VITE_API_TARGET` (defaults to `http://localhost:3000`
 
 `.env` is git-ignored and must never be committed.
 
+### Vercel image uploads
+
+Vercel deployments store uploaded media in Vercel Blob so images persist across
+deployments. In the Vercel project, create a **public** Blob store and connect it
+to the Production environment with a `BLOB_READ_WRITE_TOKEN`, then redeploy.
+Local deployments continue to save uploads in `public/uploads`.
+
 ## Admin guide
 
 1. **Site settings** — text that frames the pages: page titles, meta

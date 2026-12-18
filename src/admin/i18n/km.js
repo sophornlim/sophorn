@@ -179,7 +179,7 @@ export const KM = {
   "Filter categories for the Knowledge / News page. The slug links categories to signals.": "ប្រភេទតម្រងសម្រាប់ទំព័រចំណេះដឹង / ព័ត៌មាន។ Slug ភ្ជាប់ប្រភេទទៅសញ្ញា។",
   "Cards shown on the Knowledge / News page.": "កាតដែលបង្ហាញនៅទំព័រចំណេះដឹង / ព័ត៌មាន។",
   "Technical skills grouped under each skill group. Order the skills and groups to match the public site.": "ជំនាញបច្ចេកទេសដែលដាក់ជាក្រុមក្រោមក្រុមជំនាញនីមួយៗ។ តម្រៀបជំនាញ និងក្រុមឱ្យត្រូវនឹងគេហទំព័រសាធារណៈ។",
-  "Uploaded images available to every image field across the site. Files are stored in /uploads.": "រូបភាពដែលផ្ទុកឡើងអាចប្រើបានគ្រប់វាលរូបភាពនៅលើគេហទំព័រ។ ឯកសារត្រូវបានរក្សាទុកក្នុង /uploads។",
+  "Uploaded images are available to every image field across the site.": "រូបភាពដែលបានផ្ទុកឡើងអាចប្រើបាននៅគ្រប់វាលរូបភាពទាំងអស់លើគេហទំព័រ។",
   "Manage how you sign in and how your name appears in the admin panel.": "គ្រប់គ្រងរបៀបចូល និងរបៀបដែលឈ្មោះរបស់អ្នកបង្ហាញក្នុងផ្ទាំងគ្រប់គ្រង។",
 
   /* ---------- field labels (base names are paired with (EN)/(KM)) ---------- */

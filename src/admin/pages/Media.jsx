@@ -1,6 +1,7 @@
 /* Media library: upload (click or drag & drop), preview, copy URL, delete. */
 import { useCallback, useEffect, useRef, useState } from "react";
 import { api } from "../services/api.js";
+import { uploadMediaFile } from "../services/media-upload.js";
 import { formatBytes, formatDate } from "../../shared/format.js";
 import { t } from "../i18n/index.js";
 import Icon from "../components/Icon.jsx";
@@ -10,7 +11,6 @@ import { useConfirm } from "../components/Confirm.jsx";
 import { EmptyState, ErrorBlock, LoadingBlock, PageHeader } from "../components/ui.jsx";
 
 const ACCEPT = "image/jpeg,image/png,image/webp,image/gif,image/avif";
-const MAX_BYTES = 15 * 1024 * 1024;
 
 export default function MediaPage() {
   const toast = useToast();
@@ -58,14 +58,8 @@ export default function MediaPage() {
     for (let i = 0; i < files.length; i++) {
       const file = files[i];
       setProgress(`Uploading ${i + 1} of ${files.length}…`);
-      if (file.size > MAX_BYTES) {
-        failures.push(`${file.name}: larger than 15 MB`);
-        continue;
-      }
       try {
-        const fd = new FormData();
-        fd.append("file", file);
-        await api.upload("/media/upload", fd);
+        await uploadMediaFile(file);
         ok += 1;
       } catch (err) {
         failures.push(`${file.name}: ${err.message}`);
@@ -196,7 +190,7 @@ export default function MediaPage() {
     <div className="view">
       <PageHeader
         title="Media library"
-        subtitle="Uploaded images available to every image field across the site. Files are stored in /uploads."
+        subtitle="Uploaded images are available to every image field across the site."
         actions={
           <button className="btn btn-primary" type="button" disabled={uploading} onClick={openFilePicker}>
             <Icon name="upload" />
