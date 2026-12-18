@@ -3,8 +3,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { Router } from "express";
 import multer from "multer";
-import { del as deleteBlob, head as getBlobMetadata, issueSignedToken } from "@vercel/blob";
-import { handleUpload, handleUploadPresigned } from "@vercel/blob/client";
+import { del as deleteBlob, head as getBlobMetadata, issueSignedToken, presignUrl } from "@vercel/blob";
 import { query, withTransaction, ROOT_DIR } from "../db.js";
 import { requireAuth, requireAjax } from "../lib/auth.js";
 import { asyncHandler, HttpError, toId, logActivity } from "../lib/util.js";
@@ -460,14 +459,10 @@ function validateBlobUploadPath(pathname) {
 
 router.get("/media/upload/config", asyncHandler(async (_req, res) => {
   const authMode = getBlobUploadAuthMode();
-  const oidcSetupReady = authMode !== "oidc" || Boolean(process.env.BLOB_WEBHOOK_PUBLIC_KEY);
   res.json({
     mode: localUploadsEnabled ? "local" : "vercel-blob",
     authMode,
-    ready: localUploadsEnabled || (Boolean(authMode) && oidcSetupReady),
-    setupMessage: authMode === "oidc" && !oidcSetupReady
-      ? "Vercel Blob OIDC uploads need BLOB_WEBHOOK_PUBLIC_KEY connected to this project's Production environment."
-      : null,
+    ready: localUploadsEnabled || Boolean(authMode),
   });
 }));
 
@@ -477,42 +472,44 @@ router.post("/media/upload/token", asyncHandler(async (req, res) => {
     throw new HttpError(503, "Photo uploads need a Vercel Blob store connected to this project. Create a public Blob store and enable its BLOB_READ_WRITE_TOKEN, then redeploy.");
   }
 
-  if (authMode === "oidc") {
-    if (!process.env.BLOB_WEBHOOK_PUBLIC_KEY) {
-      throw new HttpError(503, "Vercel Blob OIDC uploads need BLOB_WEBHOOK_PUBLIC_KEY connected to this project's Production environment.");
-    }
-    const response = await handleUploadPresigned({
-      body: req.body,
-      request: req,
-      getSignedToken: async (pathname) => {
-        validateBlobUploadPath(pathname);
-        const token = await issueSignedToken({
-          pathname,
-          operations: ["put"],
-          allowedContentTypes: [...ALLOWED_IMAGE_TYPES.keys()],
-          maximumSizeInBytes: MAX_IMAGE_SIZE,
-          validUntil: Date.now() + 10 * 60 * 1000,
-        });
-        return { token };
-      },
-    });
-    res.json(response);
-    return;
+  if (req.body?.type !== "blob.generate-presigned-url") {
+    throw new HttpError(400, "Invalid image upload authorization request.");
   }
 
-  const response = await handleUpload({
-    body: req.body,
-    request: req,
-    onBeforeGenerateToken: async (pathname) => {
-      validateBlobUploadPath(pathname);
-      return {
-        allowedContentTypes: [...ALLOWED_IMAGE_TYPES.keys()],
-        maximumSizeInBytes: MAX_IMAGE_SIZE,
-        addRandomSuffix: true,
-      };
-    },
+  const pathname = String(req.body?.payload?.pathname || "");
+  validateBlobUploadPath(pathname);
+  const allowedContentTypes = [...ALLOWED_IMAGE_TYPES.keys()];
+  const validUntil = Date.now() + 10 * 60 * 1000;
+  const token = await issueSignedToken({
+    pathname,
+    operations: ["put"],
+    allowedContentTypes,
+    maximumSizeInBytes: MAX_IMAGE_SIZE,
+    validUntil,
   });
-  res.json(response);
+  const { presignedUrl } = await presignUrl(token, {
+    operation: "put",
+    pathname,
+    allowedContentTypes,
+    maximumSizeInBytes: MAX_IMAGE_SIZE,
+    validUntil: token.validUntil,
+  });
+  const signedUrl = new URL(presignedUrl);
+  const delegationToken = signedUrl.searchParams.get("vercel-blob-delegation");
+  const signature = signedUrl.searchParams.get("vercel-blob-signature");
+  if (!delegationToken || !signature) {
+    throw new HttpError(502, "Vercel Blob did not return valid upload authorization.");
+  }
+  const params = {};
+  for (const [key, value] of signedUrl.searchParams.entries()) {
+    if (key !== "pathname" && key !== "vercel-blob-delegation" && key !== "vercel-blob-signature") {
+      params[key] = value;
+    }
+  }
+  res.json({
+    type: req.body.type,
+    presignedUrlPayload: { delegationToken, signature, params },
+  });
 }));
 
 router.post("/media/upload/register", asyncHandler(async (req, res) => {
