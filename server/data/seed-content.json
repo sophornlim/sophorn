@@ -1,0 +1,1759 @@
+{
+  "settings": {
+    "seo": {
+      "title_en": "Sophorn Lim – IT Support & Data Management",
+      "title_km": "Sophorn Lim – គាំទ្រ IT និងគ្រប់គ្រងទិន្នន័យ",
+      "description_en": "Sophorn Lim — IT Support Lead and data management professional. 15+ years in health information systems, GIS, software development and humanitarian operations.",
+      "description_km": "",
+      "canonical_base": "https://example.com",
+      "og_image": "/logo/logo.png",
+      "gallery_title_en": "Sophorn Lim – Gallery",
+      "gallery_title_km": "Sophorn Lim – វិចិត្រសាល",
+      "gallery_description_en": "Sophorn Lim – Gallery. Photographs from field visits, training sessions and the places the work happened, across Cambodia and the Greater Mekong Subregion.",
+      "gallery_description_km": "រូបថតពីការចុះភូមិភាគ វគ្គបណ្តុះបណ្តាល និងកន្លែងដែលការងារបានកើតឡើង — រក្សាទុកក្រៅ CV ថ្មីបំផុតមុន។",
+      "news_title_en": "Sophorn Lim – News",
+      "news_title_km": "Sophorn Lim – ព័ត៌មាន",
+      "news_description_en": "Sophorn Lim – News. The Frontier index: AI, robotics, quantum, space, advanced technology and open mystery files.",
+      "news_description_km": "ក្រៅពី CV៖ សន្ទស្សន៍បន្តនៃបញ្ញាសិប្បនិម្មិត វិស្វកម្មកម្រិតខ្ពស់ អវកាស ការស្រាវជ្រាវកង់ទឹម និងរឿងអាថ៌កំបាំង — ប្រមូលពីមន្ទីរពិសោធន៍ ទីតាំងភូមិភាគ និងឯកសារបើកទូទាំងពិភពលោក។"
+    },
+    "profile": {
+      "name_en": "Sophorn Lim",
+      "name_km": "លឹម សោភ័ណ",
+      "role_en": "IT Support Lead · Data Management & Information Systems",
+      "role_km": "ប្រធានផ្នែកគាំទ្រ IT · គ្រប់គ្រងទិន្នន័យ និងប្រព័ន្ធព័ត៌មាន",
+      "location_en": "Phnom Penh, Cambodia",
+      "location_km": "ភ្នំពេញ កម្ពុជា",
+      "email": "sophornlimnpa@gmail.com",
+      "phone1": "069 767 696",
+      "phone2": "012 964 495"
+    },
+    "hero": {
+      "line1_en": "Data systems",
+      "line1_km": "ប្រព័ន្ធទិន្នន័យ",
+      "line2_en": "built for the field.",
+      "line2_km": "សាងសង់ដើម្បីការងារភូមិភាគ។",
+      "eyebrow_en": "IT Support Lead · Data Management & Information Systems",
+      "eyebrow_km": "ប្រធានផ្នែកគាំទ្រ IT · គ្រប់គ្រងទិន្នន័យ និងប្រព័ន្ធព័ត៌មាន",
+      "lede_en": "Over 15 years across health information systems, geospatial data and humanitarian operations — building the systems that turn field data into decisions.",
+      "lede_km": "ជាង 15 ឆ្នាំ ក្នុងប្រព័ន្ធព័ត៌មានសុខាភិបាល ទិន្នន័យភូមិសាស្ត្រ និងប្រតិបត្តិការមនុស្សធម៌ — កសាងប្រព័ន្ធដែលបំប្លែងទិន្នន័យភូមិភាគទៅជាការសម្រេចចិត្ត។",
+      "btn_primary_en": "View experience",
+      "btn_primary_km": "មើលបទពិសោធន៍",
+      "btn_primary_href": "#experiences",
+      "btn_secondary_en": "Contact me",
+      "btn_secondary_km": "ទាក់ទងខ្ញុំ",
+      "btn_secondary_href": "#contact",
+      "portrait_url": "Photos/sections/Hero-portrait.webp",
+      "portrait_alt_en": "Sophorn Lim",
+      "portrait_alt_km": "លឹម សោភ័ណ"
+    },
+    "summary": {
+      "eyebrow_en": "Professional summary",
+      "eyebrow_km": "សេចក្តីសង្ខេបវិជ្ជាជីវៈ",
+      "title_en": "Fifteen years turning field data into decisions.",
+      "title_km": "ដប់ប្រាំឆ្នាំនៃការបំប្លែងទិន្នន័យភូមិភាគទៅជាការសម្រេចចិត្ត។",
+      "lead_en": "Dedicated IT and Data Management professional with over 15 years of experience spanning health information systems, geospatial data management, humanitarian operations, and IT infrastructure. Proven track record with the World Health Organization (WHO) in developing surveillance systems, mobile applications, and dashboards using DHIS2, ArcGIS, and Go.Data. Adept at leading technical teams, building capacity, and driving data-driven decision-making in complex environments.",
+      "lead_km": "អ្នកជំនាញ IT និងគ្រប់គ្រងទិន្នន័យ ដែលមានបទពិសោធន៍ជាង 15 ឆ្នាំ ក្នុងប្រព័ន្ធព័ត៌មានសុខាភិបាល ការគ្រប់គ្រងទិន្នន័យភូមិសាស្ត្រ ប្រតិបត្តិការមនុស្សធម៌ និងហេដ្ឋារចនាសម្ព័ន្ធ IT។ មានប្រវត្តិជោគជ័យជាមួយអង្គការសុខភាពពិភពលោក (WHO) ក្នុងការអភិវឌ្ឍប្រព័ន្ធឃ្លាំមើល កម្មវិធីទូរស័ព្ទ និងផ្ទាំងព័ត៌មាន ដោយប្រើ DHIS2, ArcGIS និង Go.Data។ មានសមត្ថភាពដឹកនាំក្រុមបច្ចេកទេស កសាងសមត្ថភាព និងជំរុញការសម្រេចចិត្តដោយផ្អែកលើទិន្នន័យ ក្នុងបរិស្ថានស្មុគស្មាញ។",
+      "btn_primary_en": "Explore the experience",
+      "btn_primary_km": "រុករកបទពិសោធន៍",
+      "btn_primary_href": "#experiences",
+      "btn_secondary_en": "See references",
+      "btn_secondary_km": "មើលអ្នកយោង",
+      "btn_secondary_href": "#references"
+    },
+    "sections": {
+      "experiences": {
+        "eyebrow_en": "Professional experience · 2004—present",
+        "eyebrow_km": "បទពិសោធន៍វិជ្ជាជីវៈ · 2004—បច្ចុប្បន្ន",
+        "title_en": "Two decades across data, IT and digital health.",
+        "title_km": "ពីរទសវត្សរ៍ ក្នុងទិន្នន័យ IT និងសុខាភិបាលឌីជីថល។",
+        "subtitle_en": "From computer labs in Siem Reap to national health systems with WHO, humanitarian operations with Norwegian People’s Aid, and digital health leadership at the Ministry of Health.",
+        "subtitle_km": "ពីបន្ទប់កុំព្យូទ័រនៅសៀមរាប ដល់ប្រព័ន្ធសុខាភិបាលជាតិជាមួយ WHO ប្រតិបត្តិការមនុស្សធម៌ជាមួយ Norwegian People’s Aid និងការដឹកនាំសុខាភិបាលឌីជីថលនៅក្រសួងសុខាភិបាល។"
+      },
+      "education": {
+        "eyebrow_en": "Education · 2001—present",
+        "eyebrow_km": "ការអប់រំ · 2001—បច្ចុប្បន្ន",
+        "title_en": "A foundation in computing, still being built.",
+        "title_km": "មូលដ្ឋានគ្រឹះផ្នែកកុំព្យូទ័រ ដែលនៅតែបន្តកសាង។",
+        "subtitle_en": "Formal training in information technology, from high school through a current master’s programme in Phnom Penh.",
+        "subtitle_km": "ការបណ្តុះបណ្តាលផ្លូវការផ្នែកបច្ចេកវិទ្យាព័ត៌មាន ចាប់ពីវិទ្យាល័យ រហូតដល់កម្មវិធីអនុបណ្ឌិតបច្ចុប្បន្ននៅភ្នំពេញ។"
+      },
+      "certification": {
+        "eyebrow_en": "Certification · professional training",
+        "eyebrow_km": "វិញ្ញាបនបត្រ · ការបណ្តុះបណ្តាលវិជ្ជាជីវៈ",
+        "title_en": "Certified across networks, data, development and field systems.",
+        "title_km": "មានវិញ្ញាបនបត្រលើបណ្តាញ ទិន្នន័យ ការអភិវឌ្ឍកម្មវិធី និងប្រព័ន្ធភូមិភាគ។",
+        "subtitle_en": "Technical certificates and professional training completed alongside the work.",
+        "subtitle_km": "វិញ្ញាបនបត្របច្ចេកទេស និងការបណ្តុះបណ្តាលវិជ្ជាជីវៈ ដែលបានបញ្ចប់ព្រមជាមួយការងារ។"
+      },
+      "skills": {
+        "eyebrow_en": "Technical skill · the toolkit",
+        "eyebrow_km": "ជំនាញបច្ចេកទេស · ឧបករណ៍ប្រើប្រាស់",
+        "title_en": "Tools chosen for the problem in front of the data.",
+        "title_km": "ឧបករណ៍ដែលជ្រើសរើសតាមបញ្ហាជាក់ស្តែងនៃទិន្នន័យ។",
+        "subtitle_en": "Health information systems, geospatial analysis, software development and the infrastructure that keeps them running.",
+        "subtitle_km": "ប្រព័ន្ធព័ត៌មានសុខាភិបាល ការវិភាគភូមិសាស្ត្រ ការអភិវឌ្ឍកម្មវិធី និងហេដ្ឋារចនាសម្ព័ន្ធដែលធ្វើឱ្យវាដំណើរការ។"
+      },
+      "references": {
+        "eyebrow_en": "References · professional",
+        "eyebrow_km": "អ្នកយោង · វិជ្ជាជីវៈ",
+        "title_en": "People who have seen the work up close.",
+        "title_km": "អ្នកដែលបានឃើញការងារនេះយ៉ាងជិតស្និទ្ធ។",
+        "subtitle_en": "Four professional references from the Ministry of Health, WHO and PSI Cambodia, with contact details.",
+        "subtitle_km": "អ្នកយោងវិជ្ជាជីវៈចំនួនបួនពីក្រសួងសុខាភិបាល WHO និង PSI Cambodia ជាមួយព័ត៌មានទំនាក់ទំនង។",
+        "note_en": "Contact details are provided for professional reference checks.",
+        "note_km": "ព័ត៌មានទំនាក់ទំនងត្រូវបានផ្តល់សម្រាប់ការត្រួតពិនិត្យអ្នកយោងវិជ្ជាជីវៈ។"
+      },
+      "achievements": {
+        "eyebrow_en": "Achievements · selected impact",
+        "eyebrow_km": "សមិទ្ធផល · ឥទ្ធិពលជ្រើសរើស",
+        "title_en": "Systems that changed how the work gets done.",
+        "title_km": "ប្រព័ន្ធដែលបានផ្លាស់ប្តូររបៀបធ្វើការងារ។",
+        "subtitle_en": "A selection of national systems, field tools and capacity-building work delivered across Cambodia and the Greater Mekong Subregion.",
+        "subtitle_km": "ការជ្រើសរើសប្រព័ន្ធជាតិ ឧបករណ៍ភូមិភាគ និងការកសាងសមត្ថភាព ដែលបានអនុវត្តនៅទូទាំងកម្ពុជា និងអនុតំបន់មេគង្គធំ។"
+      },
+      "homeGallery": {
+        "eyebrow_en": "Gallery · achievement activities",
+        "eyebrow_km": "វិចិត្រសាល · សកម្មភាពសមិទ្ធផល",
+        "title_en": "Memories and activities from the field.",
+        "title_km": "អនុស្សាវរីយ៍ និងសកម្មភាពពីភូមិភាគ។",
+        "subtitle_en": "Photographs of field visits, training sessions and the projects behind the achievements — captured on the ground.",
+        "subtitle_km": "រូបថតនៃការចុះភូមិភាគ វគ្គបណ្តុះបណ្តាល និងគម្រោងនៅពីក្រោយសមិទ្ធផល — ថតនៅនឹងកន្លែង។"
+      },
+      "gallery": {
+        "eyebrow_en": "Gallery · achievement activities",
+        "eyebrow_km": "វិចិត្រសាល · សកម្មភាពសមិទ្ធផល",
+        "title_en": "Memories and activities from the field.",
+        "title_km": "អនុស្សាវរីយ៍ និងសកម្មភាពពីភូមិភាគ។",
+        "subtitle_en": "Photographs from field visits, training sessions and the places the work happened — kept outside the CV, newest first.",
+        "subtitle_km": "រូបថតពីការចុះភូមិភាគ វគ្គបណ្តុះបណ្តាល និងកន្លែងដែលការងារបានកើតឡើង — រក្សាទុកក្រៅ CV ថ្មីបំផុតមុន។"
+      },
+      "news": {
+        "eyebrow_en": "News · the frontier index · 09 Dec 2026",
+        "eyebrow_km": "ព័ត៌មាន · សន្ទស្សន៍ព្រំដែន · 09 ធ្នូ 2026",
+        "title_en": "Signals from the edge of the possible.",
+        "title_km": "សញ្ញាពីព្រំដែននៃអ្វីដែលអាចទៅរួច។",
+        "subtitle_en": "Outside the CV: a running index of artificial intelligence, advanced engineering, space, quantum research and the unexplained — gathered from labs, field sites and open files around the world.",
+        "subtitle_km": "ក្រៅពី CV៖ សន្ទស្សន៍បន្តនៃបញ្ញាសិប្បនិម្មិត វិស្វកម្មកម្រិតខ្ពស់ អវកាស ការស្រាវជ្រាវកង់ទឹម និងរឿងអាថ៌កំបាំង — ប្រមូលពីមន្ទីរពិសោធន៍ ទីតាំងភូមិភាគ និងឯកសារបើកទូទាំងពិភពលោក។",
+        "disclaimer_en": "Mystery and alien files are open questions and folklore, not verified claims. The rest is drawn from public research and reporting.",
+        "disclaimer_km": "ឯកសារអាថ៌កំបាំង និងភាវៈបរទេស គឺជាសំណួរបើក និងរឿងព្រេង មិនមែនជាការអះអាងដែលបានផ្ទៀងផ្ទាត់ទេ។ អ្វីៗផ្សេងទៀតដកស្រង់ពីការស្រាវជ្រាវ និងរបាយការណ៍សាធារណៈ។"
+      }
+    },
+    "footer": {
+      "about_en": "IT support and data management professional with 15+ years across health information systems, geospatial data and humanitarian operations.",
+      "about_km": "អ្នកជំនាញគាំទ្រ IT និងគ្រប់គ្រងទិន្នន័យ មានបទពិសោធន៍ 15+ ឆ្នាំ ក្នុងប្រព័ន្ធព័ត៌មានសុខាភិបាល ទិន្នន័យភូមិសាស្ត្រ និងប្រតិបត្តិការមនុស្សធម៌។",
+      "copyright_en": "© 2026 Sophorn Lim. All rights reserved.",
+      "copyright_km": "© 2026 Sophorn Lim។ រក្សាសិទ្ធិទាំងអស់។"
+    },
+    "extras": {
+      "languages_heading_en": "Languages",
+      "languages_heading_km": "ភាសា",
+      "languages_sub_en": "Working proficiency",
+      "languages_sub_km": "កម្រិតប្រើប្រាស់ការងារ"
+    }
+  },
+  "summary_facts": [
+    {
+      "label_en": "Based in",
+      "label_km": "មូលដ្ឋាននៅ",
+      "value_en": "Phnom Penh, Cambodia",
+      "value_km": "ភ្នំពេញ កម្ពុជា",
+      "sort_order": 1,
+      "is_visible": true
+    },
+    {
+      "label_en": "Focus",
+      "label_km": "ផ្តោតលើ",
+      "value_en": "Health information systems, GIS and IT infrastructure",
+      "value_km": "ប្រព័ន្ធព័ត៌មានសុខាភិបាល GIS និងហេដ្ឋារចនាសម្ព័ន្ធ IT",
+      "sort_order": 2,
+      "is_visible": true
+    },
+    {
+      "label_en": "Toolkit",
+      "label_km": "ឧបករណ៍ប្រើប្រាស់",
+      "value_en": "DHIS2 · Go.Data · ArcGIS · QGIS · Survey123",
+      "value_km": "",
+      "sort_order": 3,
+      "is_visible": true
+    },
+    {
+      "label_en": "Languages",
+      "label_km": "ភាសា",
+      "value_en": "Khmer (native) · English (proficient)",
+      "value_km": "ខ្មែរ (ភាសាកំណើត) · អង់គ្លេស (ជំនាញ)",
+      "sort_order": 4,
+      "is_visible": true
+    }
+  ],
+  "summary_stats": [
+    {
+      "figure_en": "15+",
+      "figure_km": "",
+      "label_en": "years in IT and data management",
+      "label_km": "ឆ្នាំក្នុង IT និងការគ្រប់គ្រងទិន្នន័យ",
+      "sort_order": 1,
+      "is_visible": true
+    },
+    {
+      "figure_en": "MOH",
+      "figure_km": "",
+      "label_en": "Digital Health System Specialist",
+      "label_km": "អ្នកជំនាញប្រព័ន្ធសុខាភិបាលឌីជីថល",
+      "sort_order": 2,
+      "is_visible": true
+    },
+    {
+      "figure_en": "WHO",
+      "figure_km": "",
+      "label_en": "surveillance systems and dashboards",
+      "label_km": "ប្រព័ន្ធឃ្លាំមើល និងផ្ទាំងព័ត៌មាន",
+      "sort_order": 3,
+      "is_visible": true
+    },
+    {
+      "figure_en": "NPA",
+      "figure_km": "",
+      "label_en": "Project Lead and Data Management",
+      "label_km": "អ្នកដឹកនាំគម្រោង និងគ្រប់គ្រងទិន្នន័យ",
+      "sort_order": 4,
+      "is_visible": true
+    },
+    {
+      "figure_en": "DHIS2",
+      "figure_km": "",
+      "label_en": "tracker, analytics and reporting",
+      "label_km": "ការតាមដាន វិភាគ និងរបាយការណ៍",
+      "sort_order": 5,
+      "is_visible": true
+    },
+    {
+      "figure_en": "GIS",
+      "figure_km": "",
+      "label_en": "ArcGIS, QGIS and field data collection",
+      "label_km": "ArcGIS, QGIS និងការប្រមូលទិន្នន័យភូមិភាគ",
+      "sort_order": 6,
+      "is_visible": true
+    }
+  ],
+  "experiences": [
+    {
+      "date_range_en": "Jan 2026 – Present",
+      "date_range_km": "មករា 2026 – បច្ចុប្បន្ន",
+      "title_en": "Digital Health Management Specialist",
+      "title_km": "អ្នកជំនាញគ្រប់គ្រងសុខាភិបាលឌីជីថល",
+      "org_en": "Ministry of Health (H-EQIP-2) · Phnom Penh, Cambodia",
+      "org_km": "ក្រសួងសុខាភិបាល (H-EQIP-2) · ភ្នំពេញ កម្ពុជា",
+      "is_featured": true,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 1,
+      "bullets": [
+        {
+          "text_en": "Lead the development and implementation of a comprehensive digital health plan aligned with the national digital health footprint, roadmap and strategy.",
+          "text_km": "ដឹកនាំការរៀបចំ និងអនុវត្តផែនការសុខាភិបាលឌីជីថលរួម ស្របតាមផែនទី ផែនការយុទ្ធសាស្ត្រ និងយុទ្ធសាស្ត្រសុខាភិបាលឌីជីថលជាតិ។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Identify, evaluate and initiate new digital health technologies, trends and best practices; conduct needs assessments across programmes and departments.",
+          "text_km": "កំណត់ វាយតម្លៃ និងចាប់ផ្តើមបច្ចេកវិទ្យាសុខាភិបាលឌីជីថលថ្មី និងការអនុវត្តន៍ល្អៗ; ធ្វើការវាយតម្លៃតម្រូវការនៅតាមកម្មវិធី និងនាយកដ្ឋាននានា។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Direct the planning, deployment and configuration of digital health platforms — EMR/EHR, telemedicine, mobile health apps, data visualisation and dashboards.",
+          "text_km": "ដឹកនាំការរៀបចំ ដាក់ពង្រាយ និងកំណត់រចនាសម្ព័ន្ធប្លាតហ្វមសុខាភិបាលឌីជីថល — EMR/EHR ទូរពេទ្យ កម្មវិធីសុខភាពតាមទូរស័ព្ទ ការបង្ហាញទិន្នន័យ និងផ្ទាំងព័ត៌មាន។",
+          "sort_order": 3
+        },
+        {
+          "text_en": "Manage vendor relationships and contracts, ensure interoperability and integration across systems, and oversee upgrades, maintenance and troubleshooting.",
+          "text_km": "គ្រប់គ្រងទំនាក់ទំនងអ្នកផ្គត់ផ្គង់ និងកិច្ចសន្យា ធានាការតភ្ជាប់ និងសមាហរណកម្មរវាងប្រព័ន្ធ ព្រមទាំងត្រួតពិនិត្យការដំឡើង ថែទាំ និងដោះស្រាយបញ្ហា។",
+          "sort_order": 4
+        },
+        {
+          "text_en": "Establish data governance policies for quality, privacy and security; design KPI dashboards and reports that inform decision-making and programme evaluation.",
+          "text_km": "បង្កើតគោលនយោបាយគ្រប់គ្រងទិន្នន័យ សម្រាប់គុណភាព ភាពឯកជន និងសុវត្ថិភាព; រចនាផ្ទាំងព័ត៌មាន KPI និងរបាយការណ៍ ដែលជួយដល់ការសម្រេចចិត្ត និងការវាយតម្លៃកម្មវិធី។",
+          "sort_order": 5
+        },
+        {
+          "text_en": "Deliver training and ongoing user support, maintain manuals and guidelines, and ensure compliance with healthcare regulations, data privacy laws and cybersecurity standards.",
+          "text_km": "ផ្តល់ការបណ្តុះបណ្តាល និងគាំទ្រអ្នកប្រើប្រាស់ជាបន្តបន្ទាប់ ថែរក្សាសៀវភៅណែនាំ និងគោលការណ៍ និងធានាការអនុលោមតាមបទប្បញ្ញត្តិសុខាភិបាល ច្បាប់ភាពឯកជនទិន្នន័យ និងស្តង់ដារសុវត្ថិភាពសាយប័រ។",
+          "sort_order": 6
+        },
+        {
+          "text_en": "Manage multiple digital health projects with plans, budgets and stakeholder communication, collaborating across clinical, IT and programme teams.",
+          "text_km": "គ្រប់គ្រងគម្រោងសុខាភិបាលឌីជីថលជាច្រើន ជាមួយផែនការ ថវិកា និងការទំនាក់ទំនងភាគីពាក់ព័ន្ធ ដោយសហការជាមួយក្រុមគ្លីនិក IT និងកម្មវិធី។",
+          "sort_order": 7
+        }
+      ]
+    },
+    {
+      "date_range_en": "Jan 2025 – Nov 2025",
+      "date_range_km": "មករា 2025 – វិច្ឆិកា 2025",
+      "title_en": "National Consultant — Mekong Malaria Elimination",
+      "title_km": "ទីប្រឹក្សាជាតិ — ការលុបបំបាត់ជំងឺគ្រុនចាញ់អាងមេគង្គ",
+      "org_en": "World Health Organization (WHO) · Phnom Penh, Cambodia",
+      "org_km": "អង្គការសុខភាពពិភពលោក (WHO) · ភ្នំពេញ កម្ពុជា",
+      "is_featured": false,
+      "is_wide": true,
+      "is_visible": true,
+      "sort_order": 2,
+      "bullets": [
+        {
+          "text_en": "Led surveillance data collection, analysis and interpretation for the Greater Mekong Subregion (GMS), contributing to accelerated malaria elimination efforts.",
+          "text_km": "ដឹកនាំការប្រមូល វិភាគ និងបកស្រាយទិន្នន័យឃ្លាំមើល សម្រាប់អនុតំបន់មេគង្គធំ (GMS) រួមចំណែកដល់ការបង្កើនល្បឿនលុបបំបាត់ជំងឺគ្រុនចាញ់។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Developed and customized reports within the Malaria Elimination Database (MEDB) on DHIS2 and national surveillance systems.",
+          "text_km": "បង្កើត និងកែសម្រួលរបាយការណ៍ក្នុងមូលដ្ឋានទិន្នន័យលុបបំបាត់ជំងឺគ្រុនចាញ់ (MEDB) លើ DHIS2 និងប្រព័ន្ធឃ្លាំមើលជាតិ។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Conducted GIS-based data analyses and produced epidemiological summaries for NMCPs, RSC, IMP and donor reporting.",
+          "text_km": "ធ្វើការវិភាគទិន្នន័យតាម GIS និងរៀបចំសេចក្តីសង្ខេបរោគរាតត្បាត សម្រាប់ NMCP, RSC, IMP និងរបាយការណ៍អ្នកឧបត្ថម្ភ។",
+          "sort_order": 3
+        },
+        {
+          "text_en": "Imported and updated GMS country dashboards on MEDB/DHIS2; developed HTML reports and mobile applications integrated with surveillance systems.",
+          "text_km": "នាំចូល និងធ្វើបច្ចុប្បន្នភាពផ្ទាំងព័ត៌មានប្រទេស GMS នៅ MEDB/DHIS2; បង្កើតរបាយការណ៍ HTML និងកម្មវិធីទូរស័ព្ទដែលភ្ជាប់ជាមួយប្រព័ន្ធឃ្លាំមើល។",
+          "sort_order": 4
+        },
+        {
+          "text_en": "Generated data presentations and reports for high-level stakeholder meetings and ad hoc field analyses.",
+          "text_km": "រៀបចំបទបង្ហាញទិន្នន័យ និងរបាយការណ៍ សម្រាប់ការប្រជុំភាគីពាក់ព័ន្ធថ្នាក់ខ្ពស់ និងការវិភាគភូមិភាគបន្ថែម។",
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "date_range_en": "Sep 2021 – Dec 2024",
+      "date_range_km": "កញ្ញា 2021 – ធ្នូ 2024",
+      "title_en": "Data Management Officer",
+      "title_km": "មន្ត្រីគ្រប់គ្រងទិន្នន័យ",
+      "org_en": "World Health Organization (WHO) · Phnom Penh, Cambodia",
+      "org_km": "អង្គការសុខភាពពិភពលោក (WHO) · ភ្នំពេញ កម្ពុជា",
+      "is_featured": false,
+      "is_wide": true,
+      "is_visible": true,
+      "sort_order": 3,
+      "bullets": [
+        {
+          "text_en": "Coordinated with the CDC data management team to ensure accurate data entry and cleaning within the Go.Data platform.",
+          "text_km": "សម្របសម្រួលជាមួយក្រុមគ្រប់គ្រងទិន្នន័យ CDC ដើម្បីធានាការបញ្ចូល និងសម្អាតទិន្នន័យបានត្រឹមត្រូវក្នុងប្លាតហ្វម Go.Data។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Supported DPHI in developing a Health Financing System and a Human Resource Information System on DHIS2.",
+          "text_km": "គាំទ្រ DPHI ក្នុងការអភិវឌ្ឍប្រព័ន្ធហិរញ្ញវត្ថុសុខាភិបាល និងប្រព័ន្ធព័ត៌មានធនធានមនុស្សលើ DHIS2។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Developed tracker capture systems for Hepatitis and Rabies surveillance on DHIS2 across all health facilities in Cambodia.",
+          "text_km": "បង្កើតប្រព័ន្ធតាមដាន (tracker capture) សម្រាប់ការឃ្លាំមើលជំងឺថ្លើម និងជំងឺឆ្កែឆ្កួត លើ DHIS2 នៅគ្រប់មណ្ឌលសុខភាពក្នុងកម្ពុជា។",
+          "sort_order": 3
+        },
+        {
+          "text_en": "Built a full ArcGIS map of all health facilities in Cambodia for the Department of Planning and Health Information.",
+          "text_km": "បង្កើតផែនទី ArcGIS ពេញលេញនៃមណ្ឌលសុខភាពទាំងអស់ក្នុងកម្ពុជា សម្រាប់នាយកដ្ឋានផែនការ និងព័ត៌មានសុខាភិបាល។",
+          "sort_order": 4
+        },
+        {
+          "text_en": "Developed mobile applications for field data collection and COVID-19 dashboards; conducted training on Go.Data and CamLIS.",
+          "text_km": "បង្កើតកម្មវិធីទូរស័ព្ទសម្រាប់ប្រមូលទិន្នន័យភូមិភាគ និងផ្ទាំងព័ត៌មាន COVID-19; បណ្តុះបណ្តាលលើ Go.Data និង CamLIS។",
+          "sort_order": 5
+        },
+        {
+          "text_en": "Performed daily quality assurance and quality control of data prior to system uploads.",
+          "text_km": "ធ្វើការធានាគុណភាព និងត្រួតពិនិត្យគុណភាពទិន្នន័យប្រចាំថ្ងៃ មុននឹងបញ្ចូលទៅប្រព័ន្ធ។",
+          "sort_order": 6
+        }
+      ]
+    },
+    {
+      "date_range_en": "Nov 2016 – Aug 2021",
+      "date_range_km": "វិច្ឆិកា 2016 – សីហា 2021",
+      "title_en": "Project Manager",
+      "title_km": "អ្នកគ្រប់គ្រងគម្រោង",
+      "org_en": "Norwegian People’s Aid (NPA) · Ratanakiri, Cambodia",
+      "org_km": "Norwegian People’s Aid (NPA) · រតនគិរី កម្ពុជា",
+      "is_featured": false,
+      "is_wide": true,
+      "is_visible": true,
+      "sort_order": 4,
+      "bullets": [
+        {
+          "text_en": "Managed daily field operations of survey teams including oversight of NPA office support staff.",
+          "text_km": "គ្រប់គ្រងប្រតិបត្តិការភូមិភាគប្រចាំថ្ងៃរបស់ក្រុមស្ទង់មតិ រួមទាំងការត្រួតពិនិត្យបុគ្គលិកគាំទ្រការិយាល័យ NPA។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Developed work plans, SOPs and operational procedures for survey, clearance, EDD and EOD operations.",
+          "text_km": "រៀបចំផែនការការងារ SOP និងនីតិវិធីប្រតិបត្តិការ សម្រាប់ប្រតិបត្តិការស្ទង់មតិ សម្អាតមីន EDD និង EOD។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Implemented monitoring and quality assurance systems; conducted monthly field monitoring and capacity building.",
+          "text_km": "អនុវត្តប្រព័ន្ធត្រួតពិនិត្យ និងធានាគុណភាព; ធ្វើការត្រួតពិនិត្យភូមិភាគ និងកសាងសមត្ថភាពប្រចាំខែ។",
+          "sort_order": 3
+        },
+        {
+          "text_en": "Prepared progress reports, case studies and training plans; ensured accountability and transparency across all activities.",
+          "text_km": "រៀបចំរបាយការណ៍វឌ្ឍនភាព ករណីសិក្សា និងផែនការបណ្តុះបណ្តាល; ធានាគណនេយ្យភាព និងតម្លាភាពក្នុងគ្រប់សកម្មភាព។",
+          "sort_order": 4
+        },
+        {
+          "text_en": "Supervised accreditation, training and deployment of new NPA multi-skilled teams.",
+          "text_km": "ត្រួតពិនិត្យការទទួលស្គាល់ ការបណ្តុះបណ្តាល និងការដាក់ពង្រាយក្រុមជំនាញចម្រុះថ្មីរបស់ NPA។",
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "date_range_en": "Oct 2015 – Oct 2016",
+      "date_range_km": "តុលា 2015 – តុលា 2016",
+      "title_en": "Information Management Officer",
+      "title_km": "មន្ត្រីគ្រប់គ្រងព័ត៌មាន",
+      "org_en": "Norwegian People’s Aid (NPA) · Ratanakiri, Cambodia",
+      "org_km": "Norwegian People’s Aid (NPA) · រតនគិរី កម្ពុជា",
+      "is_featured": false,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 5,
+      "bullets": [
+        {
+          "text_en": "Produced high-quality maps using ArcGIS Desktop to track and visualize field operation progress.",
+          "text_km": "បង្កើតផែនទីគុណភាពខ្ពស់ដោយ ArcGIS Desktop ដើម្បីតាមដាន និងបង្ហាញវឌ្ឍនភាពប្រតិបត្តិការភូមិភាគ។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Developed field data collection tools using Survey123 and ArcGIS Online dashboards for senior management.",
+          "text_km": "បង្កើតឧបករណ៍ប្រមូលទិន្នន័យភូមិភាគដោយ Survey123 និងផ្ទាំងព័ត៌មាន ArcGIS Online សម្រាប់អ្នកគ្រប់គ្រងជាន់ខ្ពស់។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Submitted monthly progress reports via SharePoint and maintained up-to-date operational datasets.",
+          "text_km": "ដាក់របាយការណ៍វឌ្ឍនភាពប្រចាំខែតាម SharePoint និងថែរក្សាទិន្នន័យប្រតិបត្តិការឱ្យទាន់សម័យ។",
+          "sort_order": 3
+        },
+        {
+          "text_en": "Provided training to field staff on GIS, GPS, map reading and digital reporting systems.",
+          "text_km": "ផ្តល់ការបណ្តុះបណ្តាលដល់បុគ្គលិកភូមិភាគ លើ GIS GPS ការអានផែនទី និងប្រព័ន្ធរបាយការណ៍ឌីជីថល។",
+          "sort_order": 4
+        },
+        {
+          "text_en": "Coordinated between CMAA capacity building and NPA to ensure project deliverables aligned with agreed proposals.",
+          "text_km": "សម្របសម្រួលរវាងការកសាងសមត្ថភាព CMAA និង NPA ដើម្បីធានាលទ្ធផលគម្រោងស្របតាមសំណើដែលបានព្រមព្រៀង។",
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "date_range_en": "Nov 2014 – Oct 2015",
+      "date_range_km": "វិច្ឆិកា 2014 – តុលា 2015",
+      "title_en": "Information Management Assistant",
+      "title_km": "ជំនួយការគ្រប់គ្រងព័ត៌មាន",
+      "org_en": "Norwegian People’s Aid (NPA) · Ratanakiri, Cambodia",
+      "org_km": "Norwegian People’s Aid (NPA) · រតនគិរី កម្ពុជា",
+      "is_featured": false,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 6,
+      "bullets": [
+        {
+          "text_en": "Coordinated with CMAC database staff on information management and data quality control.",
+          "text_km": "សម្របសម្រួលជាមួយបុគ្គលិកមូលដ្ឋានទិន្នន័យ CMAC លើការគ្រប់គ្រងព័ត៌មាន និងត្រួតពិនិត្យគុណភាពទិន្នន័យ។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Compiled and summarized programme operational data (survey/clearance) for reporting.",
+          "text_km": "ចងក្រង និងសង្ខេបទិន្នន័យប្រតិបត្តិការកម្មវិធី (ស្ទង់មតិ/សម្អាតមីន) សម្រាប់របាយការណ៍។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Provided training to field staff on computers, GPS, map reading and reporting systems.",
+          "text_km": "ផ្តល់ការបណ្តុះបណ្តាលដល់បុគ្គលិកភូមិភាគ លើកុំព្យូទ័រ GPS ការអានផែនទី និងប្រព័ន្ធរបាយការណ៍។",
+          "sort_order": 3
+        },
+        {
+          "text_en": "Submitted monthly progress reports and maintained scheduled data updates via SharePoint.",
+          "text_km": "ដាក់របាយការណ៍វឌ្ឍនភាពប្រចាំខែ និងថែរក្សាការធ្វើបច្ចុប្បន្នភាពទិន្នន័យតាមកាលវិភាគតាម SharePoint។",
+          "sort_order": 4
+        }
+      ]
+    },
+    {
+      "date_range_en": "Feb 2012 – Oct 2014",
+      "date_range_km": "កុម្ភៈ 2012 – តុលា 2014",
+      "title_en": "Project Officer",
+      "title_km": "មន្ត្រីគម្រោង",
+      "org_en": "BGP Gas and Oil Explorer · Kampong Thom, Cambodia",
+      "org_km": "BGP Gas and Oil Explorer · កំពង់ធំ កម្ពុជា",
+      "is_featured": false,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 7,
+      "bullets": [
+        {
+          "text_en": "Performed daily data entry and compiled monthly reports for submission to supervisors.",
+          "text_km": "បញ្ចូលទិន្នន័យប្រចាំថ្ងៃ និងចងក្រងរបាយការណ៍ប្រចាំខែ ដើម្បីដាក់ជូនអ្នកត្រួតពិនិត្យ។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Supervised daily worker attendance and equipment control.",
+          "text_km": "ត្រួតពិនិត្យវត្តមានកម្មករប្រចាំថ្ងៃ និងការគ្រប់គ្រងឧបករណ៍។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Managed computer maintenance and network control, and provided English–Chinese translation support.",
+          "text_km": "គ្រប់គ្រងការថែទាំកុំព្យូទ័រ និងបណ្តាញ ព្រមទាំងផ្តល់ការបកប្រែអង់គ្លេស–ចិន។",
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "date_range_en": "Jan 2010 – Jan 2012",
+      "date_range_km": "មករា 2010 – មករា 2012",
+      "title_en": "Computer Network Administration Instructor",
+      "title_km": "គ្រូបង្រៀនគ្រប់គ្រងបណ្តាញកុំព្យូទ័រ",
+      "org_en": "CamICT Solution Institute · Siem Reap, Cambodia",
+      "org_km": "CamICT Solution Institute · សៀមរាប កម្ពុជា",
+      "is_featured": false,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 8,
+      "bullets": [
+        {
+          "text_en": "Developed and delivered lesson plans for computer network administration courses.",
+          "text_km": "រៀបចំ និងបង្រៀនផែនការមេរៀនសម្រាប់វគ្គសិក្សាគ្រប់គ្រងបណ្តាញកុំព្យូទ័រ។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Organized examinations and lab practicals, and coordinated with the academic office for assessments.",
+          "text_km": "រៀបចំការប្រឡង និងការអនុវត្តក្នុងមន្ទីរពិសោធន៍ និងសម្របសម្រួលជាមួយការិយាល័យសិក្សាសម្រាប់ការវាយតម្លៃ។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Led a support team for customer IT projects including design, database analysis and implementation.",
+          "text_km": "ដឹកនាំក្រុមគាំទ្រគម្រោង IT របស់អតិថិជន រួមទាំងការរចនា ការវិភាគមូលដ្ឋានទិន្នន័យ និងការអនុវត្ត។",
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "date_range_en": "Jan 2007 – Dec 2009",
+      "date_range_km": "មករា 2007 – ធ្នូ 2009",
+      "title_en": "IT Service Coordinator",
+      "title_km": "អ្នកសម្របសម្រួលសេវា IT",
+      "org_en": "Solution for Personalize Digital Assistant · Siem Reap, Cambodia",
+      "org_km": "Solution for Personalize Digital Assistant · សៀមរាប កម្ពុជា",
+      "is_featured": false,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 9,
+      "bullets": [
+        {
+          "text_en": "Coordinated technician scheduling and client support for IT service delivery.",
+          "text_km": "សម្របសម្រួលកាលវិភាគអ្នកបច្ចេកទេស និងការគាំទ្រអតិថិជនសម្រាប់ការផ្តល់សេវា IT។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Managed customer appointments, resolved technical issues and produced weekly and monthly reports.",
+          "text_km": "គ្រប់គ្រងការណាត់ជួបអតិថិជន ដោះស្រាយបញ្ហាបច្ចេកទេស និងរៀបចំរបាយការណ៍ប្រចាំសប្តាហ៍ និងប្រចាំខែ។",
+          "sort_order": 2
+        },
+        {
+          "text_en": "Sourced and trained the team on emerging technologies to improve customer service quality.",
+          "text_km": "ស្វែងរក និងបណ្តុះបណ្តាលក្រុមលើបច្ចេកវិទ្យាថ្មីៗ ដើម្បីកែលម្អគុណភាពសេវាអតិថិជន។",
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "date_range_en": "Feb 2005 – Dec 2006",
+      "date_range_km": "កុម្ភៈ 2005 – ធ្នូ 2006",
+      "title_en": "IT Technician & Logistics Controller",
+      "title_km": "អ្នកបច្ចេកទេស IT និងអ្នកគ្រប់គ្រងដឹកជញ្ជូន",
+      "org_en": "World Bridge International School · Siem Reap, Cambodia",
+      "org_km": "World Bridge International School · សៀមរាប កម្ពុជា",
+      "is_featured": false,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 10,
+      "bullets": [
+        {
+          "text_en": "Maintained computer networks, website and email systems; controlled stock and library systems.",
+          "text_km": "ថែទាំបណ្តាញកុំព្យូទ័រ គេហទំព័រ និងប្រព័ន្ធអ៊ីមែល; គ្រប់គ្រងស្តុក និងប្រព័ន្ធបណ្ណាល័យ។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Taught Microsoft Office applications and managed student enrolment and payment data.",
+          "text_km": "បង្រៀនកម្មវិធី Microsoft Office និងគ្រប់គ្រងទិន្នន័យចុះឈ្មោះ និងការបង់ប្រាក់របស់សិស្ស។",
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "date_range_en": "Mar 2004 – Dec 2005",
+      "date_range_km": "មីនា 2004 – ធ្នូ 2005",
+      "title_en": "Computer Administrator & Instructor",
+      "title_km": "អ្នកគ្រប់គ្រងកុំព្យូទ័រ និងគ្រូបង្រៀន",
+      "org_en": "Bamboo Shoot Foundation · Siem Reap, Cambodia",
+      "org_km": "Bamboo Shoot Foundation · សៀមរាប កម្ពុជា",
+      "is_featured": false,
+      "is_wide": false,
+      "is_visible": true,
+      "sort_order": 11,
+      "bullets": [
+        {
+          "text_en": "Taught Microsoft Office (Word, Excel, PowerPoint, Access) and managed server data.",
+          "text_km": "បង្រៀន Microsoft Office (Word, Excel, PowerPoint, Access) និងគ្រប់គ្រងទិន្នន័យលើម៉ាស៊ីនមេ។",
+          "sort_order": 1
+        },
+        {
+          "text_en": "Maintained all computer network systems and provided technical support.",
+          "text_km": "ថែទាំប្រព័ន្ធបណ្តាញកុំព្យូទ័រទាំងអស់ និងផ្តល់ការគាំទ្របច្ចេកទេស។",
+          "sort_order": 2
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "period_en": "2025 – Present",
+      "period_km": "2025 – បច្ចុប្បន្ន",
+      "degree_en": "Master of Science in Information Technology",
+      "degree_km": "អនុបណ្ឌិតវិទ្យាសាស្ត្រ ផ្នែកបច្ចេកវិទ្យាព័ត៌មាន",
+      "school_en": "Build Bright University",
+      "school_km": "សាកលវិទ្យាល័យ Build Bright",
+      "location_en": "Phnom Penh, Cambodia",
+      "location_km": "ភ្នំពេញ កម្ពុជា",
+      "is_visible": true,
+      "sort_order": 1
+    },
+    {
+      "period_en": "2007 – 2011",
+      "period_km": "",
+      "degree_en": "Bachelor of Science in Information Technology",
+      "degree_km": "បរិញ្ញាបត្រវិទ្យាសាស្ត្រ ផ្នែកបច្ចេកវិទ្យាព័ត៌មាន",
+      "school_en": "Build Bright University",
+      "school_km": "សាកលវិទ្យាល័យ Build Bright",
+      "location_en": "Siem Reap, Cambodia",
+      "location_km": "សៀមរាប កម្ពុជា",
+      "is_visible": true,
+      "sort_order": 2
+    },
+    {
+      "period_en": "2001 – 2003",
+      "period_km": "",
+      "degree_en": "Baccalaureate (Grade 12)",
+      "degree_km": "សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ (ថ្នាក់ទី 12)",
+      "school_en": "Kampong Thom High School",
+      "school_km": "វិទ្យាល័យកំពង់ធំ",
+      "location_en": "Kampong Thom Province, Cambodia",
+      "location_km": "ខេត្តកំពង់ធំ កម្ពុជា",
+      "is_visible": true,
+      "sort_order": 3
+    }
+  ],
+  "certifications": [
+    {
+      "title_en": "CISCO CCNA2 — Network Engineering Certificate",
+      "title_km": "CISCO CCNA2 — វិញ្ញាបនបត្រវិស្វកម្មបណ្តាញ",
+      "category_en": "Networking",
+      "category_km": "បណ្តាញ",
+      "is_visible": true,
+      "sort_order": 1
+    },
+    {
+      "title_en": "Microsoft SharePoint Management & Data Visualization",
+      "title_km": "ការគ្រប់គ្រង Microsoft SharePoint និងការបង្ហាញទិន្នន័យ",
+      "category_en": "Data and collaboration",
+      "category_km": "ទិន្នន័យ និងកិច្ចសហការ",
+      "is_visible": true,
+      "sort_order": 2
+    },
+    {
+      "title_en": "Full Stack Web Application Development",
+      "title_km": "ការអភិវឌ្ឍកម្មវិធីគេហទំព័រ Full Stack",
+      "category_en": "Software development",
+      "category_km": "ការអភិវឌ្ឍកម្មវិធី",
+      "is_visible": true,
+      "sort_order": 3
+    },
+    {
+      "title_en": "Mobile Application Development Using AI",
+      "title_km": "ការអភិវឌ្ឍកម្មវិធីទូរស័ព្ទដោយប្រើ AI",
+      "category_en": "Mobile and artificial intelligence",
+      "category_km": "ទូរស័ព្ទ និងបញ្ញាសិប្បនិម្មិត",
+      "is_visible": true,
+      "sort_order": 4
+    },
+    {
+      "title_en": "Geographic Information Systems (GIS) — ArcGIS & QGIS",
+      "title_km": "ប្រព័ន្ធព័ត៌មានភូមិសាស្ត្រ (GIS) — ArcGIS & QGIS",
+      "category_en": "Geospatial analysis",
+      "category_km": "ការវិភាគភូមិសាស្ត្រ",
+      "is_visible": true,
+      "sort_order": 5
+    },
+    {
+      "title_en": "Advanced Drone Operation with Terrain and Imagery Analysis",
+      "title_km": "ការប្រតិបត្តិដ្រូនកម្រិតខ្ពស់ ជាមួយការវិភាគស្ថានភាពដី និងរូបភាព",
+      "category_en": "Field operations",
+      "category_km": "ប្រតិបត្តិការភូមិភាគ",
+      "is_visible": true,
+      "sort_order": 6
+    },
+    {
+      "title_en": "Operation Efficiency Management & Leadership",
+      "title_km": "ការគ្រប់គ្រងប្រសិទ្ធភាពប្រតិបត្តិការ និងភាពជាអ្នកដឹកនាំ",
+      "category_en": "Leadership and operations",
+      "category_km": "ភាពជាអ្នកដឹកនាំ និងប្រតិបត្តិការ",
+      "is_visible": true,
+      "sort_order": 7
+    },
+    {
+      "title_en": "General English Training (Level IV)",
+      "title_km": "ការបណ្តុះបណ្តាលភាសាអង់គ្លេសទូទៅ (កម្រិត IV)",
+      "category_en": "Learn for Life International School, Siem Reap",
+      "category_km": "សាលាអន្តរជាតិ Learn for Life សៀមរាប",
+      "is_visible": true,
+      "sort_order": 8
+    }
+  ],
+  "skill_groups": [
+    {
+      "title_en": "Health information systems",
+      "title_km": "ប្រព័ន្ធព័ត៌មានសុខាភិបាល",
+      "is_visible": true,
+      "sort_order": 1,
+      "items": [
+        {
+          "name_en": "DHIS2 Tracker",
+          "name_km": "DHIS2 Tracker",
+          "sort_order": 1
+        },
+        {
+          "name_en": "DHIS2 Dashboards",
+          "name_km": "DHIS2 Dashboards",
+          "sort_order": 2
+        },
+        {
+          "name_en": "DHIS2 Analytics",
+          "name_km": "DHIS2 Analytics",
+          "sort_order": 3
+        },
+        {
+          "name_en": "Go.Data Platform",
+          "name_km": "ប្លាតហ្វម Go.Data",
+          "sort_order": 4
+        },
+        {
+          "name_en": "MEDB / Malaria Elimination Database",
+          "name_km": "MEDB / មូលដ្ឋានទិន្នន័យលុបបំបាត់ជំងឺគ្រុនចាញ់",
+          "sort_order": 5
+        },
+        {
+          "name_en": "Surveillance & Epidemiology Reporting",
+          "name_km": "របាយការណ៍ឃ្លាំមើល និងរោគរាតត្បាត",
+          "sort_order": 6
+        }
+      ]
+    },
+    {
+      "title_en": "Geospatial & data tools",
+      "title_km": "ឧបករណ៍ភូមិសាស្ត្រ និងទិន្នន័យ",
+      "is_visible": true,
+      "sort_order": 2,
+      "items": [
+        {
+          "name_en": "ArcGIS Desktop",
+          "name_km": "",
+          "sort_order": 1
+        },
+        {
+          "name_en": "ArcGIS Online",
+          "name_km": "",
+          "sort_order": 2
+        },
+        {
+          "name_en": "QGIS",
+          "name_km": "",
+          "sort_order": 3
+        },
+        {
+          "name_en": "Survey123",
+          "name_km": "",
+          "sort_order": 4
+        },
+        {
+          "name_en": "GPS & Field Data Collection",
+          "name_km": "GPS និងការប្រមូលទិន្នន័យភូមិភាគ",
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "title_en": "Software development",
+      "title_km": "ការអភិវឌ្ឍកម្មវិធី",
+      "is_visible": true,
+      "sort_order": 3,
+      "items": [
+        {
+          "name_en": "HTML / Web Application Development",
+          "name_km": "HTML / ការអភិវឌ្ឍកម្មវិធីគេហទំព័រ",
+          "sort_order": 1
+        },
+        {
+          "name_en": "Mobile Application Development",
+          "name_km": "ការអភិវឌ្ឍកម្មវិធីទូរស័ព្ទ",
+          "sort_order": 2
+        },
+        {
+          "name_en": "Full Stack Development",
+          "name_km": "ការអភិវឌ្ឍ Full Stack",
+          "sort_order": 3
+        },
+        {
+          "name_en": "Database Design & Management",
+          "name_km": "ការរចនា និងគ្រប់គ្រងមូលដ្ឋានទិន្នន័យ",
+          "sort_order": 4
+        }
+      ]
+    },
+    {
+      "title_en": "IT & infrastructure",
+      "title_km": "IT និងហេដ្ឋារចនាសម្ព័ន្ធ",
+      "is_visible": true,
+      "sort_order": 4,
+      "items": [
+        {
+          "name_en": "Network Administration (CCNA)",
+          "name_km": "ការគ្រប់គ្រងបណ្តាញ (CCNA)",
+          "sort_order": 1
+        },
+        {
+          "name_en": "Microsoft SharePoint",
+          "name_km": "",
+          "sort_order": 2
+        },
+        {
+          "name_en": "Computer Maintenance & Support",
+          "name_km": "ការថែទាំ និងគាំទ្រកុំព្យូទ័រ",
+          "sort_order": 3
+        },
+        {
+          "name_en": "IT Team Leadership",
+          "name_km": "ភាពជាអ្នកដឹកនាំក្រុម IT",
+          "sort_order": 4
+        }
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name_en": "Khmer",
+      "name_km": "ខ្មែរ",
+      "level_en": "Native / mother tongue",
+      "level_km": "ភាសាកំណើត",
+      "is_visible": true,
+      "sort_order": 1
+    },
+    {
+      "name_en": "English",
+      "name_km": "អង់គ្លេស",
+      "level_en": "Proficient — read, write, speak",
+      "level_km": "ជំនាញ — អាន សរសេរ និយាយ",
+      "is_visible": true,
+      "sort_order": 2
+    }
+  ],
+  "references": [
+    {
+      "initials": "SS",
+      "name_en": "Mr. SOK Samnang",
+      "name_km": "លោក. សុខ សំណាង",
+      "title_en": "Director, Department of Digital Health",
+      "title_km": "នាយក នាយកដ្ឋានសុខាភិបាលឌីជីថល",
+      "org_en": "Ministry of Health, Cambodia",
+      "org_km": "ក្រសួងសុខាភិបាល កម្ពុជា",
+      "phone": "+855 69 222 221",
+      "email": "samnang.sok@moh.gov.kh",
+      "is_visible": true,
+      "sort_order": 1
+    },
+    {
+      "initials": "IV",
+      "name_en": "Mr. IENG Vanra",
+      "name_km": "លោក. អៀង វណ្ណរ៉ា",
+      "title_en": "Technical Officer, Information System & Surveillance",
+      "title_km": "មន្ត្រីបច្ចេកទេស ប្រព័ន្ធព័ត៌មាន និងឃ្លាំមើល",
+      "org_en": "WHO Health Emergencies (WHE), Cambodia",
+      "org_km": "អង្គការសុខភាពពិភពលោក កម្មវិធីសុខភាពប្រកបដោយអាសន្ន (WHE) កម្ពុជា",
+      "phone": "+855 12 905 530",
+      "email": "iengv@who.int",
+      "is_visible": true,
+      "sort_order": 2
+    },
+    {
+      "initials": "TR",
+      "name_en": "Mr. TRY Rady",
+      "name_km": "លោក. ទ្រី រ៉ាឌី",
+      "title_en": "Technical Officer, Database Manager",
+      "title_km": "មន្ត្រីបច្ចេកទេស អ្នកគ្រប់គ្រងមូលដ្ឋានទិន្នន័យ",
+      "org_en": "WHO Mekong Malaria Elimination (MME), Cambodia",
+      "org_km": "កម្មវិធីលុបបំបាត់ជំងឺគ្រុនចាញ់អាងមេគង្គ (MME) របស់ WHO កម្ពុជា",
+      "phone": "+855 17 891 415",
+      "email": "tryr@who.int",
+      "is_visible": true,
+      "sort_order": 3
+    },
+    {
+      "initials": "NP",
+      "name_en": "Mr. NOU Panharith",
+      "name_km": "លោក. នូ បញ្ញារិទ្ធិ",
+      "title_en": "Emergency Operations Center Project Manager",
+      "title_km": "អ្នកគ្រប់គ្រងគម្រោង មជ្ឈមណ្ឌលប្រតិបត្តិការសង្គ្រោះបន្ទាន់",
+      "org_en": "PSI Cambodia",
+      "org_km": "PSI កម្ពុជា",
+      "phone": "+855 12 662 268",
+      "email": "npanharith@psi.org.kh",
+      "is_visible": true,
+      "sort_order": 4
+    }
+  ],
+  "achievements": [
+    {
+      "tag_en": "2026 — Present",
+      "tag_km": "2026 — បច្ចុប្បន្ន",
+      "title_en": "National digital health delivery",
+      "title_km": "ការអនុវត្តសុខាភិបាលឌីជីថលជាតិ",
+      "description_en": "Leading the Ministry of Health’s digital health plan — aligning platforms, data governance and partnerships with the national roadmap.",
+      "description_km": "ដឹកនាំផែនការសុខាភិបាលឌីជីថលរបស់ក្រសួងសុខាភិបាល — តម្រូវប្លាតហ្វម ការគ្រប់គ្រងទិន្នន័យ និងដៃគូជាមួយផែនទីជាតិ។",
+      "is_visible": true,
+      "sort_order": 1
+    },
+    {
+      "tag_en": "2021 — 2025",
+      "tag_km": "",
+      "title_en": "DHIS2 systems at national scale",
+      "title_km": "ប្រព័ន្ធ DHIS2 ក្នុងទំហំជាតិ",
+      "description_en": "Built Hepatitis and Rabies tracker capture, HRIS and health financing systems used across Cambodia’s health facilities.",
+      "description_km": "បង្កើតប្រព័ន្ធតាមដានជំងឺថ្លើម និងឆ្កែឆ្កួត HRIS និងប្រព័ន្ធហិរញ្ញវត្ថុសុខាភិបាល ដែលប្រើនៅទូទាំងមណ្ឌលសុខភាពកម្ពុជា។",
+      "is_visible": true,
+      "sort_order": 2
+    },
+    {
+      "tag_en": "2021 — 2024",
+      "tag_km": "",
+      "title_en": "COVID-19 data and dashboards",
+      "title_km": "ទិន្នន័យ និងផ្ទាំងព័ត៌មាន COVID-19",
+      "description_en": "Developed Go.Data pipelines, mobile field tools and dashboards supporting the CDC’s national COVID-19 response.",
+      "description_km": "បង្កើតខ្សែសង្វាក់ទិន្នន័យ Go.Data ឧបករណ៍ភូមិភាគតាមទូរស័ព្ទ និងផ្ទាំងព័ត៌មាន គាំទ្រការឆ្លើយតប COVID-19 ជាតិរបស់ CDC។",
+      "is_visible": true,
+      "sort_order": 3
+    },
+    {
+      "tag_en": "2022",
+      "tag_km": "",
+      "title_en": "National health facility map",
+      "title_km": "ផែនទីមណ្ឌលសុខភាពជាតិ",
+      "description_en": "Created a complete ArcGIS map of Cambodia’s health facilities for the Department of Planning and Health Information.",
+      "description_km": "បង្កើតផែនទី ArcGIS ពេញលេញនៃមណ្ឌលសុខភាពកម្ពុជា សម្រាប់នាយកដ្ឋានផែនការ និងព័ត៌មានសុខាភិបាល។",
+      "is_visible": true,
+      "sort_order": 4
+    },
+    {
+      "tag_en": "2025",
+      "tag_km": "",
+      "title_en": "Mekong malaria elimination",
+      "title_km": "ការលុបបំបាត់ជំងឺគ្រុនចាញ់អាងមេគង្គ",
+      "description_en": "Produced GIS analyses, MEDB/DHIS2 dashboards and HTML reports for the Greater Mekong Subregion.",
+      "description_km": "រៀបចំការវិភាគ GIS ផ្ទាំងព័ត៌មាន MEDB/DHIS2 និងរបាយការណ៍ HTML សម្រាប់អនុតំបន់មេគង្គធំ។",
+      "is_visible": true,
+      "sort_order": 5
+    },
+    {
+      "tag_en": "2015 — 2025",
+      "tag_km": "",
+      "title_en": "Field systems and capacity building",
+      "title_km": "ប្រព័ន្ធភូមិភាគ និងការកសាងសមត្ថភាព",
+      "description_en": "Deployed Survey123/ArcGIS tools at NPA and trained national and sub-national teams in data, GIS and digital systems.",
+      "description_km": "ដាក់ពង្រាយឧបករណ៍ Survey123/ArcGIS នៅ NPA និងបណ្តុះបណ្តាលក្រុមជាតិ និងក្រោមជាតិ លើទិន្នន័យ GIS និងប្រព័ន្ធឌីជីថល។",
+      "is_visible": true,
+      "sort_order": 6
+    },
+    {
+      "tag_en": "Point of Sale",
+      "tag_km": "ចំណុចលក់",
+      "title_en": "Advance Point Of Sale — Neary Khmer Restaurant",
+      "title_km": "Advance Point Of Sale — ភោជនីយដ្ឋាន នារីខ្មែរ",
+      "description_en": "A comprehensive point-of-sale system built for Neary Khmer Restaurant in Siem Reap to manage sales, inventory, products, warehouses and multi-language support, with real-time reporting dashboards and role-based access control. Built with React, TypeScript, Express, PostgreSQL and Tailwind CSS.",
+      "description_km": "ប្រព័ន្ធលក់ផ្ទាល់ដ៏ទូលំទូលាយ សម្រាប់ភោជនីយដ្ឋាន នារីខ្មែរ ក្នុងក្រុងសៀមរាប ដើម្បីគ្រប់គ្រងការលក់ ស្តុក ផលិតផល ឃ្លាំង និងភាសាច្រើន ជាមួយផ្ទាំងរបាយការណ៍ពេលវេលាពិត និងការគ្រប់គ្រងសិទ្ធិតាមតួនាទី។ បង្កើតឡើងដោយ React, TypeScript, Express, PostgreSQL និង Tailwind CSS។",
+      "is_visible": true,
+      "sort_order": 7
+    },
+    {
+      "tag_en": "HR System",
+      "tag_km": "ប្រព័ន្ធធនធានមនុស្ស",
+      "title_en": "Human Resource Management System — Action for Development",
+      "title_km": "ប្រព័ន្ធគ្រប់គ្រងធនធានមនុស្ស — Action for Development",
+      "description_en": "A full-featured HRM system for Action for Development in Kampong Thom Province to manage projects, programme activities, staff records, performance reviews, payroll and asset management. Built with React, TypeScript, Express, PostgreSQL and Tailwind CSS.",
+      "description_km": "ប្រព័ន្ធគ្រប់គ្រងធនធានមនុស្សពេញលេញ សម្រាប់ Action for Development ក្នុងខេត្តកំពង់ធំ ដើម្បីគ្រប់គ្រងគម្រោង សកម្មភាពកម្មវិធី កំណត់ត្រាបុគ្គលិក ការវាយតម្លៃការងារ ប្រាក់ខែ និងការគ្រប់គ្រងទ្រព្យសម្បត្តិ។ បង្កើតឡើងដោយ React, TypeScript, Express, PostgreSQL និង Tailwind CSS។",
+      "is_visible": true,
+      "sort_order": 8
+    },
+    {
+      "tag_en": "Barcode System",
+      "tag_km": "ប្រព័ន្ធបាកូដ",
+      "title_en": "Barcode Generator System — Fish Farm",
+      "title_km": "ប្រព័ន្ធបង្កើតបាកូដ — កសិដ្ឋានចិញ្ចឹមត្រី",
+      "description_en": "Built for a fish farm in Battambang to generate barcodes with fish name, weight, price and expiry date for each fish before delivery to supermarkets. Built with React, TypeScript, Express, PostgreSQL and Tailwind CSS.",
+      "description_km": "បង្កើតសម្រាប់កសិដ្ឋានចិញ្ចឹមត្រីក្នុងខេត្តបាត់ដំបង ដើម្បីបង្កើតបាកូដដែលមានឈ្មោះត្រី ទម្ងន់ តម្លៃ និងថ្ងៃផុតកំណត់ សម្រាប់ត្រីនីមួយៗ មុននឹងដឹកជញ្ជូនទៅផ្សារទំនើប។ បង្កើតឡើងដោយ React, TypeScript, Express, PostgreSQL និង Tailwind CSS។",
+      "is_visible": true,
+      "sort_order": 9
+    },
+    {
+      "tag_en": "Hotel System",
+      "tag_km": "ប្រព័ន្ធសណ្ឋាគារ",
+      "title_en": "Romdoul Hotel Management System",
+      "title_km": "ប្រព័ន្ធគ្រប់គ្រងសណ្ឋាគារ រម្តូល",
+      "description_en": "A large-scale 5-star hotel management system for a premier hotel in Phnom Penh — including a guest-facing booking website, a content-management admin panel and a full hotel operations admin. Currently 45% complete. Built with React, TypeScript, Express, PostgreSQL and Tailwind CSS.",
+      "description_km": "ប្រព័ន្ធគ្រប់គ្រងសណ្ឋាគារ 5 ផ្កាយទ្រង់ទ្រាយធំ សម្រាប់សណ្ឋាគារដ៏ល្បីនៅភ្នំពេញ — រួមទាំងគេហទំព័រសម្រាប់ភ្ញៀវចុះឈ្មោះ និងកក់បន្ទប់ផ្ទាល់ ផ្ទាំងគ្រប់គ្រងមាតិកាគេហទំព័រ និងផ្ទាំងគ្រប់គ្រងប្រតិបត្តិការសណ្ឋាគារទាំងមូល។ បច្ចុប្បន្នសម្រេចបាន 45%។ បង្កើតឡើងដោយ React, TypeScript, Express, PostgreSQL និង Tailwind CSS។",
+      "is_visible": true,
+      "sort_order": 10
+    },
+    {
+      "tag_en": "DHIS2 · MEAL",
+      "tag_km": "DHIS2 · ការត្រួតពិនិត្យ និងវាយតម្លៃ",
+      "title_en": "DHIS2: MEAL System — Project Activity Management",
+      "title_km": "ប្រព័ន្ធ DHIS2: MEAL — ការគ្រប់គ្រងសកម្មភាពគម្រោង",
+      "description_en": "A Monitoring, Evaluation, Accountability and Learning (MEAL) system on DHIS2 to manage all field project activities for a development organization across Preah Vihear, Kampong Cham and Kampong Thom — with a custom data-entry app for easier entry than the default DHIS2 app. Built with React, Java, Spring Boot, PostgreSQL and DHIS2.",
+      "description_km": "ប្រព័ន្ធត្រួតពិនិត្យ វាយតម្លៃ គណនេយ្យភាព និងការរៀនសូត្រ (MEAL) លើ DHIS2 ដើម្បីគ្រប់គ្រងសកម្មភាពគម្រោងភូមិភាគទាំងអស់សម្រាប់អង្គការអភិវឌ្ឍន៍មួយ នៅខេត្តព្រះវិហារ កំពង់ចាម និងកំពង់ធំ — ជាមួយកម្មវិធីបញ្ចូលទិន្នន័យផ្ទាល់ខ្លួន ងាយស្រួលជាងកម្មវិធី DHIS2 លំនាំដើម។ បង្កើតឡើងដោយ React, Java, Spring Boot, PostgreSQL និង DHIS2។",
+      "is_visible": true,
+      "sort_order": 11
+    },
+    {
+      "tag_en": "Mobile POS",
+      "tag_km": "POS ចល័ត",
+      "title_en": "Smart POS — Restaurant Management Mobile App",
+      "title_km": "Smart POS — កម្មវិធីគ្រប់គ្រងភោជនីយដ្ឋានលើទូរស័ព្ទ",
+      "description_en": "A mobile point-of-sale system for large restaurant operations — sales, kitchen and bartender screens, sold-product tracking, inventory, reporting and invoice printing directly from a mobile device. Built with React Native, Node.js, Tailwind and PostgreSQL.",
+      "description_km": "ប្រព័ន្ធលក់ផ្ទាល់ចល័ត សម្រាប់ប្រតិបត្តិការភោជនីយដ្ឋានធំៗ — ការលក់ អេក្រង់ផ្ទះបាយ និងបារតេនឌ័រ ការតាមដានផលិតផលលក់ ស្តុក របាយការណ៍ និងការបោះពុម្ពវិក្កយបត្រ ដោយផ្ទាល់ពីទូរស័ព្ទ។ បង្កើតឡើងដោយ React Native, Node.js, Tailwind និង PostgreSQL។",
+      "is_visible": true,
+      "sort_order": 12
+    },
+    {
+      "tag_en": "DHIS2 · Finance",
+      "tag_km": "DHIS2 · ហិរញ្ញវត្ថុ",
+      "title_en": "Health Financing — DHIS2 Government Funding Management",
+      "title_km": "ការហិរញ្ញប្បទានសុខាភិបាល — ការគ្រប់គ្រងមូលនិធិរដ្ឋាភិបាលលើ DHIS2",
+      "description_en": "Developed on DHIS2 to support the Department of Planning and Health Information at the Ministry of Health — managing government funding, including daily, monthly and yearly income from each health facility, expenses and payments. Built with DHIS2, React, Java and PostgreSQL.",
+      "description_km": "បង្កើតលើ DHIS2 ដើម្បីគាំទ្រនាយកដ្ឋានផែនការ និងព័ត៌មានសុខាភិបាល នៃក្រសួងសុខាភិបាល — គ្រប់គ្រងមូលនិធិរដ្ឋាភិបាល រួមទាំងប្រាក់ចូលប្រចាំថ្ងៃ ប្រចាំខែ និងប្រចាំឆ្នាំពីមណ្ឌលសុខភាពនីមួយៗ ចំណាយ និងការបង់ប្រាក់។ បង្កើតឡើងដោយ DHIS2, React, Java និង PostgreSQL។",
+      "is_visible": true,
+      "sort_order": 13
+    },
+    {
+      "tag_en": "GIS Mapping",
+      "tag_km": "ការគូសផែនទី GIS",
+      "title_en": "Geographic Data — Health Facility GIS Mapping",
+      "title_km": "ទិន្នន័យភូមិសាស្ត្រ — ការគូសផែនទីមណ្ឌលសុខភាពដោយ GIS",
+      "description_en": "Supported the Ministry of Health (under WHO funding) to collect and map all health facility locations nationwide, producing a comprehensive GIS map published on Google Maps for the Ministry's health coverage plan. Built with ArcGIS, QGIS and Google Maps.",
+      "description_km": "គាំទ្រក្រសួងសុខាភិបាល (ក្រោមហិរញ្ញប្បទាន WHO) ក្នុងការប្រមូល និងគូសផែនទីទីតាំងមណ្ឌលសុខភាពទាំងអស់ទូទាំងប្រទេស ដោយបង្កើតផែនទី GIS ពេញលេញដាក់បង្ហាញលើ Google Maps សម្រាប់គម្រោងផែនការគម្របសុខាភិបាលរបស់ក្រសួង។ បង្កើតឡើងដោយ ArcGIS, QGIS និង Google Maps។",
+      "is_visible": true,
+      "sort_order": 14
+    },
+    {
+      "tag_en": "Digital Health · Website",
+      "tag_km": "សុខាភិបាលឌីជីថល · គេហទំព័រ",
+      "title_en": "Department of Digital Health Professional Website",
+      "title_km": "គេហទំព័រអាជីពរបស់នាយកដ្ឋានសុខាភិបាលឌីជីថល",
+      "description_en": "A professional website for the Department of Digital Health that lays out all relevant information about the department and shares updates on the digital health system and the national digital health strategy.",
+      "description_km": "គេហទំព័រអាជីពសម្រាប់នាយកដ្ឋានសុខាភិបាលឌីជីថល ដែលបង្ហាញព័ត៌មានពាក់ព័ន្ធទាំងអស់អំពីនាយកដ្ឋាន និងចែករំលែកការធ្វើបច្ចុប្បន្នភាពនៃប្រព័ន្ធសុខាភិបាលឌីជីថល និងយុទ្ធសាស្ត្រសុខាភិបាលឌីជីថលជាតិ។",
+      "is_visible": true,
+      "sort_order": 15
+    },
+    {
+      "tag_en": "Event System",
+      "tag_km": "ប្រព័ន្ធព្រឹត្តិការណ៍",
+      "title_en": "Event Registration Management System",
+      "title_km": "ប្រព័ន្ធគ្រប់គ្រងការចុះឈ្មោះព្រឹត្តិការណ៍",
+      "description_en": "Supports the Ministry of Health to manage and control all participant registrations for meetings and events, deploy and manage first-aid teams during national events, and track staff movement during working days for any meeting or event — in-country and abroad — including staff leave management.",
+      "description_km": "គាំទ្រក្រសួងសុខាភិបាលក្នុងការគ្រប់គ្រង និងត្រួតពិនិត្យការចុះឈ្មោះអ្នកចូលរួមទាំងអស់សម្រាប់ការប្រជុំ និងព្រឹត្តិការណ៍ ដាក់ពង្រាយ និងគ្រប់គ្រងក្រុមសង្គ្រោះបឋមក្នុងព្រឹត្តិការណ៍ជាតិ ព្រមទាំងតាមដាន និងគ្រប់គ្រងចលនាបុគ្គលិកក្នុងថ្ងៃធ្វើការសម្រាប់ការប្រជុំ ឬព្រឹត្តិការណ៍ណាមួយ — ក្នុងប្រទេស និងក្រៅប្រទេស — រួមទាំងការគ្រប់គ្រងការឈប់សម្រាករបស់បុគ្គលិក។",
+      "is_visible": true,
+      "sort_order": 16
+    },
+    {
+      "tag_en": "eLearning",
+      "tag_km": "ការសិក្សាអនឡាញ",
+      "title_en": "Knowledge Hub Management System",
+      "title_km": "ប្រព័ន្ធគ្រប់គ្រងមជ្ឈមណ្ឌលចំណេះដឹង",
+      "description_en": "Supports the Department of Digital Health to deliver online e-learning to health staff across the country — with online exams and certification — and to manage and control documents, SOPs and health guidelines.",
+      "description_km": "គាំទ្រនាយកដ្ឋានសុខាភិបាលឌីជីថលក្នុងការផ្តល់ការសិក្សាអនឡាញដល់បុគ្គលិកសុខាភិបាលទូទាំងប្រទេស — ជាមួយការប្រឡង និងការផ្តល់វិញ្ញាបនបត្រអនឡាញ — ព្រមទាំងគ្រប់គ្រង និងត្រួតពិនិត្យឯកសារ SOP និងគោលការណ៍ណែនាំសុខាភិបាល។",
+      "is_visible": true,
+      "sort_order": 17
+    },
+    {
+      "tag_en": "Logistics",
+      "tag_km": "ភស្តុភារ",
+      "title_en": "Logistic Management Information System",
+      "title_km": "ប្រព័ន្ធព័ត៌មានគ្រប់គ្រងភស្តុភារ",
+      "description_en": "Manages and controls all health supplies — including medicines and other health equipment — transporting them to health facilities based on requests, procurement plans and purchase orders.",
+      "description_km": "គ្រប់គ្រង និងត្រួតពិនិត្យភស្តុភារសុខាភិបាលទាំងអស់ — រួមទាំងថ្នាំ និងឧបករណ៍សុខាភិបាលផ្សេងៗ — ដឹកជញ្ជូនទៅមណ្ឌលសុខភាពតាមសំណើ ផែនការលទ្ធកម្ម និងបញ្ជាទិញ។",
+      "is_visible": true,
+      "sort_order": 18
+    },
+    {
+      "tag_en": "Resource System",
+      "tag_km": "ប្រព័ន្ធធនធាន",
+      "title_en": "Health Facility Resource System",
+      "title_km": "ប្រព័ន្ធធនធានមណ្ឌលសុខភាព",
+      "description_en": "Manages and monitors, on a monthly basis, all health equipment at each health facility across the country.",
+      "description_km": "គ្រប់គ្រង និងតាមដានជាប្រចាំខែនូវឧបករណ៍សុខាភិបាលទាំងអស់នៅមណ្ឌលសុខភាពនីមួយៗទូទាំងប្រទេស។",
+      "is_visible": true,
+      "sort_order": 19
+    },
+    {
+      "tag_en": "EMR · EHR",
+      "tag_km": "កំណត់ត្រាអេឡិចត្រូនិក",
+      "title_en": "Electronic Medical Record System",
+      "title_km": "ប្រព័ន្ធកំណត់ត្រាវេជ្ជសាស្ត្រអេឡិចត្រូនិក",
+      "description_en": "Manages and controls all patient records, laboratory records, disease records and national health-finance claims.",
+      "description_km": "គ្រប់គ្រង និងត្រួតពិនិត្យកំណត់ត្រាអ្នកជំងឺទាំងអស់ កំណត់ត្រាមន្ទីរពិសោធន៍ កំណត់ត្រាជំងឺ និងការទាមទារហិរញ្ញវត្ថុសុខាភិបាលជាតិ។",
+      "is_visible": true,
+      "sort_order": 20
+    }
+  ],
+  "gallery_photos": [
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20200930_111044.jpg",
+      "large_url": "Photos/Gallery/large/20200930_111044.jpg",
+      "alt_en": "Photograph from 30 Sep 2020",
+      "alt_km": "រូបថតពី 30 កញ្ញា 2020",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2020-09-30",
+      "sort_order": 1,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20200303_184855.jpg",
+      "large_url": "Photos/Gallery/large/20200303_184855.jpg",
+      "alt_en": "Photograph from 03 Mar 2020",
+      "alt_km": "រូបថតពី 3 មីនា 2020",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2020-03-03",
+      "sort_order": 2,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20200223_142125.jpg",
+      "large_url": "Photos/Gallery/large/20200223_142125.jpg",
+      "alt_en": "Photograph from 23 Feb 2020",
+      "alt_km": "រូបថតពី 23 កុម្ភៈ 2020",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2020-02-23",
+      "sort_order": 3,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20200220_103019.jpg",
+      "large_url": "Photos/Gallery/large/20200220_103019.jpg",
+      "alt_en": "Photograph from 20 Feb 2020",
+      "alt_km": "រូបថតពី 20 កុម្ភៈ 2020",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2020-02-20",
+      "sort_order": 4,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20180415_141438.jpg",
+      "large_url": "Photos/Gallery/large/20180415_141438.jpg",
+      "alt_en": "Photograph from 15 Apr 2018",
+      "alt_km": "រូបថតពី 15 មេសា 2018",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2018-04-15",
+      "sort_order": 5,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20180211_165457.jpg",
+      "large_url": "Photos/Gallery/large/20180211_165457.jpg",
+      "alt_en": "Photograph from 11 Feb 2018",
+      "alt_km": "រូបថតពី 11 កុម្ភៈ 2018",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2018-02-11",
+      "sort_order": 6,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170506_124318.jpg",
+      "large_url": "Photos/Gallery/large/20170506_124318.jpg",
+      "alt_en": "Photograph from 06 May 2017",
+      "alt_km": "រូបថតពី 6 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-06",
+      "sort_order": 7,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170506_120740.jpg",
+      "large_url": "Photos/Gallery/large/20170506_120740.jpg",
+      "alt_en": "Photograph from 06 May 2017",
+      "alt_km": "រូបថតពី 6 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-06",
+      "sort_order": 8,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170506_110149.jpg",
+      "large_url": "Photos/Gallery/large/20170506_110149.jpg",
+      "alt_en": "Photograph from 06 May 2017",
+      "alt_km": "រូបថតពី 6 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-06",
+      "sort_order": 9,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170505_081755_029_01.jpg",
+      "large_url": "Photos/Gallery/large/20170505_081755_029_01.jpg",
+      "alt_en": "Photograph from 05 May 2017",
+      "alt_km": "រូបថតពី 5 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-05",
+      "sort_order": 10,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170504_102257_002.jpg",
+      "large_url": "Photos/Gallery/large/20170504_102257_002.jpg",
+      "alt_en": "Photograph from 04 May 2017",
+      "alt_km": "រូបថតពី 4 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-04",
+      "sort_order": 11,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170503_081839.jpg",
+      "large_url": "Photos/Gallery/large/20170503_081839.jpg",
+      "alt_en": "Photograph from 03 May 2017",
+      "alt_km": "រូបថតពី 3 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-03",
+      "sort_order": 12,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170502_130406.jpg",
+      "large_url": "Photos/Gallery/large/20170502_130406.jpg",
+      "alt_en": "Photograph from 02 May 2017",
+      "alt_km": "រូបថតពី 2 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-02",
+      "sort_order": 13,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170502_081018.jpg",
+      "large_url": "Photos/Gallery/large/20170502_081018.jpg",
+      "alt_en": "Photograph from 02 May 2017",
+      "alt_km": "រូបថតពី 2 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-02",
+      "sort_order": 14,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170501_151437.jpg",
+      "large_url": "Photos/Gallery/large/20170501_151437.jpg",
+      "alt_en": "Photograph from 01 May 2017",
+      "alt_km": "រូបថតពី 1 ឧសភា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-05-01",
+      "sort_order": 15,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170429_175403.jpg",
+      "large_url": "Photos/Gallery/large/20170429_175403.jpg",
+      "alt_en": "Photograph from 29 Apr 2017",
+      "alt_km": "រូបថតពី 29 មេសា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-04-29",
+      "sort_order": 16,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170420_135435.jpg",
+      "large_url": "Photos/Gallery/large/20170420_135435.jpg",
+      "alt_en": "Photograph from 20 Apr 2017",
+      "alt_km": "រូបថតពី 20 មេសា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-04-20",
+      "sort_order": 17,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20170105_103854.jpg",
+      "large_url": "Photos/Gallery/large/20170105_103854.jpg",
+      "alt_en": "Photograph from 05 Jan 2017",
+      "alt_km": "រូបថតពី 5 មករា 2017",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2017-01-05",
+      "sort_order": 18,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/20160422_114350.jpg",
+      "large_url": "Photos/Gallery/large/20160422_114350.jpg",
+      "alt_en": "Photograph from 22 Apr 2016",
+      "alt_km": "រូបថតពី 22 មេសា 2016",
+      "caption_en": "",
+      "caption_km": "",
+      "taken_on": "2016-04-22",
+      "sort_order": 19,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/Digital%20Health%20Management%20Specialist.jpg",
+      "large_url": "Photos/Gallery/large/Digital%20Health%20Management%20Specialist.jpg",
+      "alt_en": "Digital Health Management Specialist",
+      "alt_km": "អ្នកជំនាញគ្រប់គ្រងសុខាភិបាលឌីជីថល",
+      "caption_en": "Digital Health Management Specialist",
+      "caption_km": "អ្នកជំនាញគ្រប់គ្រងសុខាភិបាលឌីជីថល",
+      "taken_on": null,
+      "sort_order": 20,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/Project%20Manager.jpg",
+      "large_url": "Photos/Gallery/large/Project%20Manager.jpg",
+      "alt_en": "Project Manager",
+      "alt_km": "អ្នកគ្រប់គ្រងគម្រោង",
+      "caption_en": "Project Manager",
+      "caption_km": "អ្នកគ្រប់គ្រងគម្រោង",
+      "taken_on": null,
+      "sort_order": 21,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0002.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0002.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 22,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0408.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0408.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 23,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0409.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0409.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 24,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0410.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0410.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 25,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0411.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0411.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 26,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0413.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0413.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 27,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0415.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0415.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 28,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0416.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0416.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 29,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0417.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0417.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 30,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0419.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0419.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 31,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0420.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0420.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 32,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_0421.jpg",
+      "large_url": "Photos/Gallery/large/IMG_0421.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 33,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_8328.jpg",
+      "large_url": "Photos/Gallery/large/IMG_8328.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 34,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/IMG_8331.jpg",
+      "large_url": "Photos/Gallery/large/IMG_8331.jpg",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 35,
+      "is_visible": true,
+      "show_in_coverflow": true
+    },
+    {
+      "thumb_url": "Photos/Gallery/thumbs/LSP9.JPG",
+      "large_url": "Photos/Gallery/large/LSP9.JPG",
+      "alt_en": "Undated record",
+      "alt_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "caption_en": "Undated record",
+      "caption_km": "កំណត់ត្រាគ្មានកាលបរិច្ឆេទ",
+      "taken_on": null,
+      "sort_order": 36,
+      "is_visible": true,
+      "show_in_coverflow": true
+    }
+  ],
+  "signal_categories": [
+    {
+      "slug": "ai",
+      "label_en": "AI",
+      "label_km": "",
+      "sort_order": 1
+    },
+    {
+      "slug": "robots",
+      "label_en": "Robots",
+      "label_km": "រ៉ូបូត",
+      "sort_order": 2
+    },
+    {
+      "slug": "quantum",
+      "label_en": "Quantum",
+      "label_km": "កង់ទឹម",
+      "sort_order": 3
+    },
+    {
+      "slug": "space",
+      "label_en": "Space",
+      "label_km": "អវកាស",
+      "sort_order": 4
+    },
+    {
+      "slug": "advanced",
+      "label_en": "Advanced",
+      "label_km": "កម្រិតខ្ពស់",
+      "sort_order": 5
+    },
+    {
+      "slug": "mystery",
+      "label_en": "Mysteries",
+      "label_km": "អាថ៌កំបាំង",
+      "sort_order": 6
+    },
+    {
+      "slug": "alien",
+      "label_en": "Alien",
+      "label_km": "ភាវៈបរទេស",
+      "sort_order": 7
+    }
+  ],
+  "signals": [
+    {
+      "category_slug": "ai",
+      "tag_en": "AI",
+      "tag_km": "",
+      "meta_en": "Shenzhen, China · 09 Dec 2026",
+      "meta_km": "ស៊ែនជៀន ចិន · 09 ធ្នូ 2026",
+      "title_en": "Small models move onto the factory floor",
+      "title_km": "ម៉ូដែលតូចៗចូលដល់រោងចក្រ",
+      "body_en": "On-device agents are replacing cloud round-trips on production lines, where a few milliseconds decide the day’s throughput.",
+      "body_km": "ភ្នាក់ងារក្នុងឧបករណ៍កំពុងជំនួសការទំនាក់ទំនងពពកនៅខ្សែផលិតកម្ម ដែលមីលីវិនាទីពីរបីកំណត់ទិន្នផលប្រចាំថ្ងៃ។",
+      "link_label_en": "Read the signal",
+      "link_label_km": "អានសញ្ញា",
+      "link_url": "#news",
+      "hue": 212,
+      "is_visible": true,
+      "sort_order": 1
+    },
+    {
+      "category_slug": "robots",
+      "tag_en": "Robotics",
+      "tag_km": "រ៉ូបូត",
+      "meta_en": "Tokyo, Japan · 08 Dec 2026",
+      "meta_km": "តូក្យូ ជប៉ុន · 08 ធ្នូ 2026",
+      "title_en": "Soft machines learn by doing",
+      "title_km": "ម៉ាស៊ីនទន់រៀនតាមការអនុវត្ត",
+      "body_en": "Silicone-bodied robots are teaching themselves to grip fragile objects without a central controller — or a hard shell.",
+      "body_km": "រ៉ូបូតដែលមានខ្លួនធ្វើពីស៊ីលីកូន កំពុងរៀនខ្លួនឯងដើម្បីកាន់វត្ថុផុយ ដោយគ្មានឧបករណ៍បញ្ជាកណ្តាល — ឬសំបករឹង។",
+      "link_label_en": "Read the signal",
+      "link_label_km": "អានសញ្ញា",
+      "link_url": "#news",
+      "hue": 164,
+      "is_visible": true,
+      "sort_order": 2
+    },
+    {
+      "category_slug": "quantum",
+      "tag_en": "Quantum",
+      "tag_km": "កង់ទឹម",
+      "meta_en": "Delft, Netherlands · 07 Dec 2026",
+      "meta_km": "ដេលហ្វ ហូឡង់ · 07 ធ្នូ 2026",
+      "title_en": "Qubits cross the error-correction line",
+      "title_km": "Qubit ឆ្លងកាត់ដែនកំណត់កែកំហុស",
+      "body_en": "A logical qubit now outlives its physical parts long enough to matter. The engineering race has a new benchmark.",
+      "body_km": "Qubit ឡូជីចក់ឥឡូវរស់បានយូរជាងផ្នែករូបវន្តរបស់វា គ្រប់គ្រាន់ដើម្បីមានអត្ថន័យ។ ការប្រកួតវិស្វកម្មមានស្តង់ដារថ្មី។",
+      "link_label_en": "Read the signal",
+      "link_label_km": "អានសញ្ញា",
+      "link_url": "#news",
+      "hue": 265,
+      "is_visible": true,
+      "sort_order": 3
+    },
+    {
+      "category_slug": "space",
+      "tag_en": "Space",
+      "tag_km": "អវកាស",
+      "meta_en": "Atacama, Chile · 06 Dec 2026",
+      "meta_km": "អាតាកាម៉ា ឈីលី · 06 ធ្នូ 2026",
+      "title_en": "A new eye opens on the dark side",
+      "title_km": "ភ្នែកថ្មីបើកមើលផ្នែកងងឹត",
+      "body_en": "Next-generation radio arrays are listening for the first stars — and for anything in the noise that doesn’t sound like them.",
+      "body_km": "អារេវិទ្យុជំនាន់ថ្មីកំពុងស្តាប់រកផ្កាយដំបូង — និងរកអ្វីដែលមិនដូចពួកវាក្នុងសំឡេងរំខាន។",
+      "link_label_en": "Read the signal",
+      "link_label_km": "អានសញ្ញា",
+      "link_url": "#news",
+      "hue": 232,
+      "is_visible": true,
+      "sort_order": 4
+    },
+    {
+      "category_slug": "advanced",
+      "tag_en": "Materials",
+      "tag_km": "វត្ថុធាតុ",
+      "meta_en": "Trondheim, Norway · 05 Dec 2026",
+      "meta_km": "ត្រុនហៃម ន័រវេស · 05 ធ្នូ 2026",
+      "title_en": "The lattice that keeps its cool",
+      "title_km": "បណ្តាញសំណាញ់ដែលរក្សាភាពត្រជាក់",
+      "body_en": "A metamaterial stores and releases heat with almost no loss, pointing toward cooling systems without compressors.",
+      "body_km": "មេតាវត្ថុធាតុផ្ទុក និងបញ្ចេញកំដៅដោយស្ទើរតែគ្មានការបាត់បង់ ដែលចង្អុលទៅរកប្រព័ន្ធត្រជាក់ដោយគ្មានម៉ាស៊ីនបង្ហាប់។",
+      "link_label_en": "Read the signal",
+      "link_label_km": "អានសញ្ញា",
+      "link_url": "#news",
+      "hue": 190,
+      "is_visible": true,
+      "sort_order": 5
+    },
+    {
+      "category_slug": "advanced",
+      "tag_en": "Biotech",
+      "tag_km": "ជីវបច្ចេកវិទ្យា",
+      "meta_en": "Kyoto, Japan · 04 Dec 2026",
+      "meta_km": "ក្យូតូ ជប៉ុន · 04 ធ្នូ 2026",
+      "title_en": "Organoids take a clinical step",
+      "title_km": "Organoid ឈានមួយជំហានឆ្នាំងគ្លីនិក",
+      "body_en": "Lab-grown tissue is moving from petri dish to patient trials, with ethics boards following close behind.",
+      "body_km": "ជាលិកាដែលដាំក្នុងមន្ទីរពិសោធន៍កំពុងផ្លាស់ពីចាន Petri ទៅការសាកល្បងលើអ្នកជំងឺ ដោយមានគណៈកម្មការសីលធម៌តាមដានយ៉ាងជិត។",
+      "link_label_en": "Read the signal",
+      "link_label_km": "អានសញ្ញា",
+      "link_url": "#news",
+      "hue": 338,
+      "is_visible": true,
+      "sort_order": 6
+    },
+    {
+      "category_slug": "advanced",
+      "tag_en": "Energy",
+      "tag_km": "ថាមពល",
+      "meta_en": "Cadarache, France · 03 Dec 2026",
+      "meta_km": "កាដារ៉ាស បារាំង · 03 ធ្នូ 2026",
+      "title_en": "Fusion’s next bottleneck is the supply chain",
+      "title_km": "ឧបសគ្គបន្ទាប់នៃ Fusion គឺខ្សែសង្វាក់ផ្គត់ផ្គង់",
+      "body_en": "The physics milestone is in sight. The harder problem is producing the parts and the fuel at industrial scale.",
+      "body_km": "គោលដៅរូបវិទ្យានៅជិតហើយ។ បញ្ហាពិបាកជាងគឺការផលិតគ្រឿងបន្លាស់ និងឥន្ធនៈក្នុងទំហំឧស្សាហកម្ម។",
+      "link_label_en": "Read the signal",
+      "link_label_km": "អានសញ្ញា",
+      "link_url": "#news",
+      "hue": 35,
+      "is_visible": true,
+      "sort_order": 7
+    },
+    {
+      "category_slug": "mystery",
+      "tag_en": "Mystery file",
+      "tag_km": "ឯកសារអាថ៌កំបាំង",
+      "meta_en": "Baltic Sea · Open file",
+      "meta_km": "សមុទ្របាល់ទិក · ឯកសារបើក",
+      "title_en": "The Baltic Sea anomaly, still unexplained",
+      "title_km": "អាថ៌កំបាំងសមុទ្របាល់ទិក នៅតែគ្មានការពន្យល់",
+      "body_en": "Sonar returns a 60-metre disc with a drag trail. Every expedition finds a new question instead of an answer.",
+      "body_km": "សូណារបង្ហាញថាសធំ 60 ម៉ែត្រ ជាមួយដានអូស។ រាល់បេសកកម្មរកឃើញសំណួរថ្មីជំនួសឱ្យចម្លើយ។",
+      "link_label_en": "Open the file",
+      "link_label_km": "បើកឯកសារ",
+      "link_url": "#news",
+      "hue": 174,
+      "is_visible": true,
+      "sort_order": 8
+    },
+    {
+      "category_slug": "alien",
+      "tag_en": "Alien file",
+      "tag_km": "ឯកសារភាវៈបរទេស",
+      "meta_en": "Big Ear, Ohio · Open file",
+      "meta_km": "ប៊ីកអៀរ អូហៃអូ · ឯកសារបើក",
+      "title_en": "A new listen at the Wow! signal’s coordinates",
+      "title_km": "ការស្តាប់ថ្មីនៅកូអរដោនេសញ្ញា Wow!",
+      "body_en": "A modern array is re-pointing at Sagittarius to test old explanations — and to leave the door open a crack.",
+      "body_km": "អារេទំនើបកំពុងតម្រង់ជាថ្មីទៅកាន់ Sagittarius ដើម្បីសាកល្បងការពន្យល់ចាស់ — និងទុកទ្វារបើកបន្តិច។",
+      "link_label_en": "Open the file",
+      "link_label_km": "បើកឯកសារ",
+      "link_url": "#news",
+      "hue": 288,
+      "is_visible": true,
+      "sort_order": 9
+    }
+  ]
+}
