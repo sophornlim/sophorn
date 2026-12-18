@@ -3,7 +3,8 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { Router } from "express";
 import multer from "multer";
-import { del as deleteBlob, head as getBlobMetadata, issueSignedToken, presignUrl } from "@vercel/blob";
+import { del as deleteBlob, head as getBlobMetadata, issueSignedToken } from "@vercel/blob";
+import { handleUploadPresigned } from "@vercel/blob/client";
 import { query, withTransaction, ROOT_DIR } from "../db.js";
 import { requireAuth, requireAjax } from "../lib/auth.js";
 import { asyncHandler, HttpError, toId, logActivity } from "../lib/util.js";
@@ -444,6 +445,10 @@ const ALLOWED_IMAGE_TYPES = new Map([
 ]);
 const MAX_IMAGE_SIZE = 15 * 1024 * 1024;
 const PUBLIC_BLOB_HOST_SUFFIX = ".public.blob.vercel-storage.com";
+/* No completion callback is used; the SDK still requires a key to verify callback events. */
+const uploadWebhookPublicKey = process.env.BLOB_WEBHOOK_PUBLIC_KEY || crypto
+  .generateKeyPairSync("ed25519")
+  .publicKey.export({ type: "spki", format: "pem" });
 
 function getBlobUploadAuthMode() {
   if (process.env.VERCEL_OIDC_TOKEN && process.env.BLOB_STORE_ID) return "oidc";
@@ -472,44 +477,31 @@ router.post("/media/upload/token", asyncHandler(async (req, res) => {
     throw new HttpError(503, "Photo uploads need a Vercel Blob store connected to this project. Create a public Blob store and enable its BLOB_READ_WRITE_TOKEN, then redeploy.");
   }
 
-  if (req.body?.type !== "blob.generate-presigned-url") {
-    throw new HttpError(400, "Invalid image upload authorization request.");
-  }
-
-  const pathname = String(req.body?.payload?.pathname || "");
-  validateBlobUploadPath(pathname);
   const allowedContentTypes = [...ALLOWED_IMAGE_TYPES.keys()];
-  const validUntil = Date.now() + 10 * 60 * 1000;
-  const token = await issueSignedToken({
-    pathname,
-    operations: ["put"],
-    allowedContentTypes,
-    maximumSizeInBytes: MAX_IMAGE_SIZE,
-    validUntil,
+  const response = await handleUploadPresigned({
+    body: req.body,
+    request: req,
+    webhookPublicKey: uploadWebhookPublicKey,
+    getSignedToken: async (pathname) => {
+      validateBlobUploadPath(pathname);
+      const token = await issueSignedToken({
+        pathname,
+        operations: ["put"],
+        allowedContentTypes,
+        maximumSizeInBytes: MAX_IMAGE_SIZE,
+        validUntil: Date.now() + 10 * 60 * 1000,
+      });
+      return {
+        token,
+        urlOptions: {
+          allowedContentTypes,
+          maximumSizeInBytes: MAX_IMAGE_SIZE,
+          validUntil: token.validUntil,
+        },
+      };
+    },
   });
-  const { presignedUrl } = await presignUrl(token, {
-    operation: "put",
-    pathname,
-    allowedContentTypes,
-    maximumSizeInBytes: MAX_IMAGE_SIZE,
-    validUntil: token.validUntil,
-  });
-  const signedUrl = new URL(presignedUrl);
-  const delegationToken = signedUrl.searchParams.get("vercel-blob-delegation");
-  const signature = signedUrl.searchParams.get("vercel-blob-signature");
-  if (!delegationToken || !signature) {
-    throw new HttpError(502, "Vercel Blob did not return valid upload authorization.");
-  }
-  const params = {};
-  for (const [key, value] of signedUrl.searchParams.entries()) {
-    if (key !== "pathname" && key !== "vercel-blob-delegation" && key !== "vercel-blob-signature") {
-      params[key] = value;
-    }
-  }
-  res.json({
-    type: req.body.type,
-    presignedUrlPayload: { delegationToken, signature, params },
-  });
+  res.json(response);
 }));
 
 router.post("/media/upload/register", asyncHandler(async (req, res) => {
