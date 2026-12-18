@@ -447,13 +447,26 @@ const MAX_IMAGE_SIZE = 15 * 1024 * 1024;
 const PUBLIC_BLOB_HOST_SUFFIX = ".public.blob.vercel-storage.com";
 const PRIVATE_BLOB_HOST_SUFFIX = ".private.blob.vercel-storage.com";
 /* No completion callback is used; the SDK still requires a key to verify callback events. */
-const uploadWebhookPublicKey = process.env.BLOB_WEBHOOK_PUBLIC_KEY || crypto
+const uploadWebhookPublicKey = process.env.SOPHORN_WEBHOOK_PUBLIC_KEY ||
+  process.env.SOPHORN_BLOB_WEBHOOK_PUBLIC_KEY ||
+  process.env.BLOB_WEBHOOK_PUBLIC_KEY || crypto
   .generateKeyPairSync("ed25519")
   .publicKey.export({ type: "spki", format: "pem" });
 
+function getBlobSdkOptions() {
+  const prefixedToken = process.env.SOPHORN_READ_WRITE_TOKEN || process.env.SOPHORN_BLOB_READ_WRITE_TOKEN;
+  const prefixedStoreId = process.env.SOPHORN_STORE_ID || process.env.SOPHORN_BLOB_STORE_ID;
+  if (prefixedToken) return { token: prefixedToken };
+  if (prefixedStoreId && process.env.VERCEL_OIDC_TOKEN) return { storeId: prefixedStoreId };
+  if (process.env.VERCEL_OIDC_TOKEN && process.env.BLOB_STORE_ID) return { storeId: process.env.BLOB_STORE_ID };
+  if (process.env.BLOB_READ_WRITE_TOKEN) return { token: process.env.BLOB_READ_WRITE_TOKEN };
+  return null;
+}
+
 function getBlobUploadAuthMode() {
-  if (process.env.VERCEL_OIDC_TOKEN && process.env.BLOB_STORE_ID) return "oidc";
-  if (process.env.BLOB_READ_WRITE_TOKEN) return "read-write";
+  const options = getBlobSdkOptions();
+  if (options?.token) return "read-write";
+  if (options?.storeId) return "oidc";
   return null;
 }
 
@@ -481,9 +494,9 @@ router.get("/media/upload/config", asyncHandler(async (_req, res) => {
 }));
 
 router.post("/media/upload/token", asyncHandler(async (req, res) => {
-  const authMode = getBlobUploadAuthMode();
-  if (!authMode) {
-    throw new HttpError(503, "Photo uploads need a Vercel Blob store connected to this project. Create a public Blob store and enable its BLOB_READ_WRITE_TOKEN, then redeploy.");
+  const blobSdkOptions = getBlobSdkOptions();
+  if (!blobSdkOptions) {
+    throw new HttpError(503, "Photo uploads need a public Vercel Blob store connected with BLOB_STORE_ID and OIDC, BLOB_READ_WRITE_TOKEN, or matching SOPHORN-prefixed credentials, then redeployed.");
   }
 
   const allowedContentTypes = [...ALLOWED_IMAGE_TYPES.keys()];
@@ -496,6 +509,7 @@ router.post("/media/upload/token", asyncHandler(async (req, res) => {
       getSignedToken: async (pathname) => {
         validateBlobUploadPath(pathname);
         const token = await issueSignedToken({
+          ...blobSdkOptions,
           pathname,
           operations: ["put"],
           allowedContentTypes,
@@ -544,7 +558,7 @@ router.post("/media/upload/register", asyncHandler(async (req, res) => {
     throw new HttpError(400, "Image must be uploaded to this project's public Vercel Blob store.");
   }
 
-  const blob = await getBlobMetadata(url.href);
+  const blob = await getBlobMetadata(url.href, getBlobSdkOptions() || {});
   if (blob.pathname !== pathname) throw new HttpError(400, "The uploaded image path did not match the Blob file path.");
   if (blob.size > MAX_IMAGE_SIZE) throw new HttpError(400, "The uploaded image exceeds the 15 MB limit.");
   if (!ALLOWED_IMAGE_TYPES.has(blob.contentType)) {
@@ -615,7 +629,7 @@ router.delete("/media/:id", asyncHandler(async (req, res) => {
   if (!found.rowCount) throw new HttpError(404, "Media item not found.");
   const row = found.rows[0];
   if (String(row.url || "").startsWith("https://") && row.filename.startsWith("media/")) {
-    await deleteBlob(row.url);
+    await deleteBlob(row.url, getBlobSdkOptions() || {});
   } else {
     const filePath = path.resolve(uploadDir, row.filename);
     if (filePath.startsWith(uploadDir + path.sep)) {

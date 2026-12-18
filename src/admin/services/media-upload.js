@@ -25,7 +25,7 @@ export async function uploadMediaFile(file) {
     return api.upload("/media/upload", formData);
   }
   if (!config.ready) {
-    throw new Error("Photo uploads need a public Vercel Blob store connected to this project with OIDC or a BLOB_READ_WRITE_TOKEN.");
+    throw new Error("Photo uploads need a public Vercel Blob store connected to Production with OIDC or a BLOB_READ_WRITE_TOKEN (including SOPHORN-prefixed credentials).");
   }
 
   const safeName = file.name.replace(/[\\/]/g, "_");

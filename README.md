@@ -107,7 +107,7 @@ Vercel deployments store uploaded media in Vercel Blob so images persist across
 deployments. In the Vercel project, create a **public** Blob store and connect it
 to the Production environment, then redeploy. The upload route supports both
 Vercel OIDC connections and stores configured with `BLOB_READ_WRITE_TOKEN`.
-OIDC connections also need `BLOB_WEBHOOK_PUBLIC_KEY` available to the project.
+It also accepts the `SOPHORN_STORE_ID` / `SOPHORN_READ_WRITE_TOKEN` custom prefix.
 Local deployments continue to save uploads in `public/uploads`.
 
 ## Admin guide
