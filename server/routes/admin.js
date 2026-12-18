@@ -445,6 +445,7 @@ const ALLOWED_IMAGE_TYPES = new Map([
 ]);
 const MAX_IMAGE_SIZE = 15 * 1024 * 1024;
 const PUBLIC_BLOB_HOST_SUFFIX = ".public.blob.vercel-storage.com";
+const PRIVATE_BLOB_HOST_SUFFIX = ".private.blob.vercel-storage.com";
 /* No completion callback is used; the SDK still requires a key to verify callback events. */
 const uploadWebhookPublicKey = process.env.BLOB_WEBHOOK_PUBLIC_KEY || crypto
   .generateKeyPairSync("ed25519")
@@ -514,18 +515,24 @@ router.post("/media/upload/register", asyncHandler(async (req, res) => {
   } catch (_) {
     throw new HttpError(400, "Invalid image URL.");
   }
-  if (
-    url.protocol !== "https:" ||
-    !url.hostname.endsWith(PUBLIC_BLOB_HOST_SUFFIX) ||
-    !pathname.startsWith("media/") ||
-    pathname.includes("..")
-  ) {
+  if (url.protocol !== "https:") {
+    throw new HttpError(400, "Image URL must use HTTPS.");
+  }
+  if (url.hostname.endsWith(PRIVATE_BLOB_HOST_SUFFIX)) {
+    throw new HttpError(400, "The active Blob store is private. Connect the new public Blob store to the sophorn project for Production, then redeploy.");
+  }
+  if (!url.hostname.endsWith(PUBLIC_BLOB_HOST_SUFFIX)) {
+    throw new HttpError(400, "Image must be uploaded to this project's public Vercel Blob store.");
+  }
+  if (!pathname.startsWith("media/") || pathname.includes("..")) {
     throw new HttpError(400, "Image must be uploaded to this project's public Vercel Blob store.");
   }
 
   const blob = await getBlobMetadata(url.href);
-  if (blob.pathname !== pathname || blob.size > MAX_IMAGE_SIZE || !ALLOWED_IMAGE_TYPES.has(blob.contentType)) {
-    throw new HttpError(400, "The uploaded file is not an allowed image or exceeds 15 MB.");
+  if (blob.pathname !== pathname) throw new HttpError(400, "The uploaded image path did not match the Blob file path.");
+  if (blob.size > MAX_IMAGE_SIZE) throw new HttpError(400, "The uploaded image exceeds the 15 MB limit.");
+  if (!ALLOWED_IMAGE_TYPES.has(blob.contentType)) {
+    throw new HttpError(400, `Blob returned an unsupported image type (${blob.contentType || "unknown"}).`);
   }
 
   const inserted = await query(
