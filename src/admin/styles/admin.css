@@ -355,7 +355,8 @@ input[type="number"] { max-width: 100%; }
 }
 .login-art-photo {
   display: block; width: 100%; height: clamp(250px, 54vh, 560px);
-  object-fit: contain; object-position: bottom center;
+  object-fit: cover; object-position: center;
+  border-radius: 16px;
   filter: drop-shadow(0 16px 26px rgba(40, 32, 20, 0.15));
 }
 .login-art-copy { min-width: 0; max-width: 470px; }

@@ -12,18 +12,49 @@ export default function Login({ notice = "", onSuccess }) {
   const [submitting, setSubmitting] = useState(false);
   const usernameRef = useRef(null);
   const passwordRef = useRef(null);
+  const brandNameRef = useRef(null);
+  const brandSubtitleRef = useRef(null);
   const aliveRef = useRef(true);
   const submittingRef = useRef(false);
 
   useEffect(() => {
     aliveRef.current = true;
     document.title = "Sign in · Content Manager";
+    function fitBrandSubtitle() {
+      const brandName = brandNameRef.current;
+      const subtitle = brandSubtitleRef.current;
+      if (!brandName || !subtitle) return;
+
+      const measureText = (element) => {
+        const range = document.createRange();
+        range.selectNodeContents(element);
+        return range.getBoundingClientRect().width;
+      };
+
+      subtitle.style.letterSpacing = "0px";
+      const naturalWidth = measureText(subtitle);
+      subtitle.style.letterSpacing = "1px";
+      const onePixelWider = measureText(subtitle);
+      const trackingWidth = onePixelWider - naturalWidth;
+      const targetWidth = measureText(brandName);
+      const letterSpacing = trackingWidth > 0
+        ? Math.max(0, (targetWidth - naturalWidth) / trackingWidth)
+        : 0;
+      subtitle.style.letterSpacing = `${letterSpacing}px`;
+    }
+
     const raf = requestAnimationFrame(() => {
       if (usernameRef.current) usernameRef.current.focus();
+      fitBrandSubtitle();
+    });
+    window.addEventListener("resize", fitBrandSubtitle);
+    if (document.fonts?.ready) document.fonts.ready.then(() => {
+      if (aliveRef.current) fitBrandSubtitle();
     });
     return () => {
       aliveRef.current = false;
       cancelAnimationFrame(raf);
+      window.removeEventListener("resize", fitBrandSubtitle);
     };
   }, []);
 
@@ -75,12 +106,12 @@ export default function Login({ notice = "", onSuccess }) {
           <div className="login-art-top">
             <img className="login-logo" src="/logo/logo.png" alt="" />
             <div className="login-brand-copy">
-              <p className="login-kicker">Sophorn Lim</p>
-              <h1 className="admin-brand-subtitle login-brand-title">លឹម សោភ័ណ</h1>
+              <p className="login-kicker" ref={brandNameRef}>Sophorn Lim</p>
+              <h1 className="admin-brand-subtitle login-brand-title" ref={brandSubtitleRef}>លឹម សោភ័ណ</h1>
             </div>
           </div>
           <div className="login-art-mid">
-            <img className="login-art-photo" src="/Photos/sections/Hero-portrait.webp" alt="Sophorn Lim" />
+            <img className="login-art-photo" src="/Photos/Gallery/large/20170506_124318.jpg" alt="Sophorn Lim" />
             <div className="login-art-copy">
               <p className="login-lead">
                 {t("Update every page, photo and headline on the website — in English and Khmer — without touching code.")}
