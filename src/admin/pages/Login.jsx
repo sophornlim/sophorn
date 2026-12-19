@@ -111,7 +111,6 @@ export default function Login({ notice = "", onSuccess }) {
             </div>
           </div>
           <div className="login-art-mid">
-            <img className="login-art-photo" src="/Photos/Gallery/large/20170506_124318.jpg" alt="Sophorn Lim" />
             <div className="login-art-copy">
               <p className="login-lead">
                 {t("Update every page, photo and headline on the website — in English and Khmer — without touching code.")}
