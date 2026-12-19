@@ -287,6 +287,38 @@ html[lang="km"] .chip, html[lang="km"] .stack span, html[lang="km"] .lang span, 
 html[lang="km"] .nav nav a, html[lang="km"] .btn, html[lang="km"] .chip, html[lang="km"] .card-link, html[lang="km"] .gal figcaption { line-height: 1.7; }
 html[lang="km"] .gal figcaption, html[lang="km"] .lb-fig figcaption { line-height: 1.85; }
 
+/* ---------- responsive primary navigation ---------- */
+.mobile-menu-toggle { display: none; }
+@media (max-width: 1200px) {
+  .mobile-menu-toggle {
+    display: grid; width: 44px; height: 44px; flex: 0 0 44px;
+    place-items: center; border-radius: 50%;
+  }
+  .nav-tools { gap: .35rem; }
+  .site-primary-nav {
+    display: none; order: 3; flex: 0 0 100%; flex-direction: column; align-items: stretch;
+    gap: 0; width: 100%; max-height: min(60vh, 24rem); overflow-x: hidden; overflow-y: auto;
+    padding: .25rem .1rem .45rem; border-top: 1px solid var(--line);
+    scrollbar-width: thin; scrollbar-color: rgba(0, 0, 0, .25) transparent;
+  }
+  .site-primary-nav.is-open { display: flex; }
+  .site-primary-nav > a {
+    display: flex; align-items: center; min-height: 44px; padding: .65rem .75rem;
+    border-bottom: 1px solid var(--line); white-space: normal; font-size: .95rem; line-height: 1.4;
+  }
+  .site-primary-nav > a:last-child { border-bottom: 0; }
+  .site-primary-nav > a:hover, .site-primary-nav > a:focus-visible, .site-primary-nav > a.active {
+    background: rgba(194, 65, 12, .08); border-radius: .6rem; color: var(--brand);
+  }
+}
+@media (max-width: 400px) {
+  .nav-tools { gap: .22rem; }
+  .nav-tools .tool-btn { width: 2.1rem; height: 2.1rem; }
+  .mobile-menu-toggle { width: 2.35rem; height: 2.35rem; flex-basis: 2.35rem; }
+  .lang-switch button { width: 1.65rem; height: 1.45rem; }
+  .lang-switch button svg { width: 1.35rem; }
+}
+
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

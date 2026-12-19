@@ -37,6 +37,36 @@ export default function SiteHeader({ lang, page, t }) {
   /* ---------------- active nav link + scroll spy ---------------- */
   const [active, setActive] = useState(isIndex ? "top" : "");
   const navRef = useRef(null);
+  const headerRef = useRef(null);
+  const mobileMenuToggleRef = useRef(null);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const closeOnDesktop = () => {
+      if (window.innerWidth > 1200) setMobileMenuOpen(false);
+    };
+    window.addEventListener("resize", closeOnDesktop);
+    return () => window.removeEventListener("resize", closeOnDesktop);
+  }, []);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return undefined;
+    const onPointerDown = (e) => {
+      if (headerRef.current && !headerRef.current.contains(e.target)) setMobileMenuOpen(false);
+    };
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") {
+        setMobileMenuOpen(false);
+        mobileMenuToggleRef.current?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [mobileMenuOpen]);
 
   useEffect(() => {
     if (!isIndex) return undefined;
@@ -331,7 +361,7 @@ export default function SiteHeader({ lang, page, t }) {
     "whitespace-nowrap text-[.95rem] font-normal text-[var(--brand)] no-underline transition-colors hover:text-[var(--brand)] max-[1320px]:min-[961px]:text-[.79rem] max-[960px]:text-[.9rem]";
 
   return (
-    <header className="nav fixed inset-x-0 top-0 z-10 flex items-center justify-between gap-4 border-b border-black/5 bg-[var(--void)] px-[clamp(1.25rem,5vw,5rem)] pt-[calc(env(safe-area-inset-top,0px)+.5rem)] pb-2 backdrop-blur-xl backdrop-saturate-150 max-[1320px]:min-[961px]:px-4 max-[960px]:flex-wrap max-[960px]:gap-y-[.55rem]">
+    <header ref={headerRef} className="nav fixed inset-x-0 top-0 z-10 flex items-center justify-between gap-4 border-b border-black/5 bg-[var(--void)] px-[clamp(1.25rem,5vw,5rem)] pt-[calc(env(safe-area-inset-top,0px)+.5rem)] pb-2 backdrop-blur-xl backdrop-saturate-150 max-[1320px]:min-[961px]:px-4 max-[1200px]:flex-wrap max-[1200px]:gap-y-[.55rem]">
       <a
         ref={brandRef}
         className={`brand flex items-center gap-[.6rem] no-underline ${dragging ? "is-dragging" : ""}`}
@@ -356,8 +386,9 @@ export default function SiteHeader({ lang, page, t }) {
 
       <nav
         ref={navRef}
+        id="primary-navigation"
         aria-label="Primary"
-        className="flex min-w-0 gap-7 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden max-[1320px]:min-[961px]:gap-[.6rem] max-[960px]:order-3 max-[960px]:basis-full max-[960px]:gap-[.95rem]"
+        className={`site-primary-nav flex min-w-0 gap-7 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden max-[1320px]:min-[961px]:gap-[.6rem]${mobileMenuOpen ? " is-open" : ""}`}
       >
         {NAV_LINKS.map((l) => {
           const on = isIndex && active === l.id;
@@ -368,6 +399,7 @@ export default function SiteHeader({ lang, page, t }) {
               className={`${linkClass}${on ? " active" : ""}`}
               aria-current={on ? "page" : undefined}
               onClick={() => {
+                setMobileMenuOpen(false);
                 if (isIndex) {
                   document.body.classList.add("intro-done");
                   setActive(l.id);
@@ -448,6 +480,20 @@ export default function SiteHeader({ lang, page, t }) {
             <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
           </svg>
         </a>
+        <button
+          ref={mobileMenuToggleRef}
+          className={`${TOOL_BTN} mobile-menu-toggle order-4`}
+          type="button"
+          aria-label={t(mobileMenuOpen ? "Close menu" : "Open menu")}
+          title={t(mobileMenuOpen ? "Close menu" : "Open menu")}
+          aria-expanded={mobileMenuOpen}
+          aria-controls="primary-navigation"
+          onClick={() => setMobileMenuOpen((open) => !open)}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" className="size-[1.2rem] fill-none stroke-current stroke-2 [stroke-linecap:round]">
+            {mobileMenuOpen ? <path d="m6 6 12 12M18 6 6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+          </svg>
+        </button>
       </div>
 
       {searchOpen ? (

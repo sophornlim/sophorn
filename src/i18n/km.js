@@ -9,6 +9,8 @@ export const KM = {
   "References": "អ្នកណែនាំ",
   "Achievements": "សមិទ្ធផល",
   "Knowledge": "ចំណេះដឹង",
+  "Open menu": "បើកម៉ឺនុយ",
+  "Close menu": "បិទម៉ឺនុយ",
   "Details": "ព័ត៌មានលម្អិត",
   "Explore": "រុករក",
   "Contact": "ទំនាក់ទំនង",
