@@ -74,29 +74,32 @@ export default function Login({ notice = "", onSuccess }) {
         <section className="login-art">
           <div className="login-art-top">
             <img className="login-logo" src="/logo/logo.png" alt="" />
-            <div>
+            <div className="login-brand-copy">
               <p className="login-kicker">Sophorn Lim</p>
-              <h1>{t("Content Manager")}</h1>
+              <h1 className="admin-brand-subtitle login-brand-title">លឹម សោភ័ណ</h1>
             </div>
           </div>
           <div className="login-art-mid">
-            <p className="login-lead">
-              {t("Update every page, photo and headline on the website — in English and Khmer — without touching code.")}
-            </p>
-            <ul className="login-points">
-              <li>
-                <Icon name="check" />
-                {t("Edit the home, gallery and knowledge pages")}
-              </li>
-              <li>
-                <Icon name="check" />
-                {t("Upload and reuse images from the media library")}
-              </li>
-              <li>
-                <Icon name="check" />
-                {t("Manage English and Khmer content side by side")}
-              </li>
-            </ul>
+            <img className="login-art-photo" src="/Photos/sections/Hero-portrait.webp" alt="Sophorn Lim" />
+            <div className="login-art-copy">
+              <p className="login-lead">
+                {t("Update every page, photo and headline on the website — in English and Khmer — without touching code.")}
+              </p>
+              <ul className="login-points">
+                <li>
+                  <Icon name="check" />
+                  {t("Edit the home, gallery and knowledge pages")}
+                </li>
+                <li>
+                  <Icon name="check" />
+                  {t("Upload and reuse images from the media library")}
+                </li>
+                <li>
+                  <Icon name="check" />
+                  {t("Manage English and Khmer content side by side")}
+                </li>
+              </ul>
+            </div>
           </div>
           <a className="login-back" href="/">
             <Icon name="external" />

@@ -156,8 +156,8 @@ export default function Shell({ admin, setAdmin, onLogout }) {
           <div className="side-brand">
             <img src="/logo/logo.png" alt="" className="side-logo" />
             <div data-no-i18n="">
-              <strong>SOPHORN LIM</strong>
-              <span>លឹម សោភ័ណ</span>
+              <strong className="admin-brand-name">SOPHORN LIM</strong>
+              <span className="admin-brand-subtitle">លឹម សោភ័ណ</span>
             </div>
           </div>
           <nav className="side-nav" aria-label="Admin sections">
