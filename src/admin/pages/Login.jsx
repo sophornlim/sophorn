@@ -38,7 +38,7 @@ export default function Login({ notice = "", onSuccess }) {
       const trackingWidth = onePixelWider - naturalWidth;
       const targetWidth = measureText(brandName);
       const letterSpacing = trackingWidth > 0
-        ? Math.max(0, (targetWidth - naturalWidth) / trackingWidth)
+        ? (targetWidth - naturalWidth) / trackingWidth
         : 0;
       subtitle.style.letterSpacing = `${letterSpacing}px`;
     }
@@ -102,6 +102,17 @@ export default function Login({ notice = "", onSuccess }) {
   return (
     <div className="login-shell">
       <div className="login-page">
+        <div className="login-country-flag" role="img" aria-label="Cambodia flag">
+          <svg viewBox="0 0 30 20" aria-hidden="true">
+            <rect width="30" height="20" fill="#032ea1" />
+            <rect y="5" width="30" height="10" fill="#e00025" />
+            <g fill="#fff">
+              <path d="M10.8 13.2h8.4v-.6h-.8V9.4l-1.2-1.1V6.8h-.9v1.3h-3.6V6.8h-.9v1.5l-1.2 1.1v3.2h-.8z" />
+              <rect x="9.6" y="11.5" width=".9" height="1.7" />
+              <rect x="19.5" y="11.5" width=".9" height="1.7" />
+            </g>
+          </svg>
+        </div>
         <section className="login-art">
           <div className="login-art-top">
             <img className="login-logo" src="/logo/logo.png" alt="" />
