@@ -355,7 +355,16 @@ input[type="number"] { max-width: 100%; }
 .login-art .admin-brand-subtitle { font-size: 18px; line-height: 1.5; }
 .login-art .login-brand-title { color: var(--muted); }
 .login-art-mid {
-  width: min(100%, 470px); position: relative; z-index: 1;
+  width: min(100%, 800px); display: grid;
+  grid-template-columns: minmax(128px, 0.62fr) minmax(0, 1fr);
+  align-items: center; gap: clamp(18px, 3vw, 40px);
+  position: relative; z-index: 1;
+}
+.login-art-photo {
+  display: block; width: 100%; height: clamp(250px, 54vh, 560px);
+  object-fit: cover; object-position: center;
+  border-radius: 16px;
+  filter: drop-shadow(0 16px 26px rgba(40, 32, 20, 0.15));
 }
 .login-art-copy { min-width: 0; max-width: 470px; }
 .login-lead { font-size: 22px; line-height: 1.5; font-weight: 300; color: var(--ink); margin-bottom: 24px; }
@@ -402,7 +411,16 @@ input[type="number"] { max-width: 100%; }
 @media (max-width: 860px) {
   .login-page { grid-template-columns: 1fr; }
   .login-art { padding: 26px 24px; gap: 20px; }
-  .login-art-mid { display: none; }
+  .login-art-mid {
+    display: grid; width: 100%;
+    grid-template-columns: minmax(76px, 0.34fr) minmax(0, 1fr); gap: 14px;
+  }
+  .login-art-photo { height: clamp(112px, 38vw, 168px); border-radius: 12px; }
+  .login-art-copy { max-width: none; }
+  .login-lead { font-size: 15px; line-height: 1.4; margin-bottom: 10px; }
+  .login-points { gap: 6px; font-size: 12.5px; }
+  .login-points li { align-items: flex-start; gap: 8px; }
+  .login-points .ic svg { width: 14px; height: 14px; }
   .login-panel { padding: 26px 20px 40px; align-items: start; }
   .login-card { padding: 26px 22px; }
 }

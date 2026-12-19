@@ -122,6 +122,11 @@ export default function Login({ notice = "", onSuccess }) {
             </div>
           </div>
           <div className="login-art-mid">
+            <img
+              className="login-art-photo"
+              src="https://7cjc4y9242fkzqhq.public.blob.vercel-storage.com/media/Experiences-7ec898af-1265-4938-a56d-a2b6efd89615.webp"
+              alt="Experiences"
+            />
             <div className="login-art-copy">
               <p className="login-lead">
                 {t("Update every page, photo and headline on the website — in English and Khmer — without touching code.")}
