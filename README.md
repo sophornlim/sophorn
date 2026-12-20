@@ -81,6 +81,7 @@ runs on another port, set `VITE_API_TARGET` (defaults to `http://localhost:3000`
 | `npm run dev` | Start the Vite dev server (React public site + admin, hot reload). |
 | `npm run dev:server` | Start Express with Node's watch mode (restarts on server changes). |
 | `npm run build` | Build both React apps into `dist/` (`index.html`, `admin.html`, hashed assets). |
+| `npm test` | Run security regression tests for uploads, request origins, URLs and headers. |
 | `npm start` | Start Express; serves the API, the built front end from `dist/` and static assets. |
 | `npm run seed` | Apply `server/schema.sql`, seed content **if empty**, ensure the admin account exists. |
 | `npm run seed:force` | Apply schema and replace **all** site content with the bundled seed (admin account is kept). |

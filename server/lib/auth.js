@@ -92,15 +92,17 @@ export function requireAjax(req, res, next) {
     return res.status(403).json({ error: "Missing X-Requested-With header" });
   }
   const origin = req.get("origin");
-  if (origin) {
-    try {
-      const parsed = new URL(origin);
-      if (parsed.host !== req.get("host")) {
-        return res.status(403).json({ error: "Cross-origin request blocked" });
-      }
-    } catch (_) {
-      return res.status(403).json({ error: "Invalid origin" });
+  if (!origin) {
+    return res.status(403).json({ error: "Missing request origin" });
+  }
+  try {
+    const parsed = new URL(origin);
+    const expectedProtocol = req.protocol === "https" ? "https:" : "http:";
+    if (parsed.origin !== `${expectedProtocol}//${req.get("host")}`) {
+      return res.status(403).json({ error: "Cross-origin request blocked" });
     }
+  } catch (_) {
+    return res.status(403).json({ error: "Invalid origin" });
   }
   next();
 }

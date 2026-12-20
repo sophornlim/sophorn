@@ -8,6 +8,7 @@ import { handleUploadPresigned } from "@vercel/blob/client";
 import { query, withTransaction, ROOT_DIR } from "../db.js";
 import { requireAuth, requireAjax } from "../lib/auth.js";
 import { asyncHandler, HttpError, toId, logActivity } from "../lib/util.js";
+import { matchesImageSignature } from "../lib/image.js";
 
 const router = Router();
 const uploadDir = path.join(ROOT_DIR, "public", "uploads");
@@ -612,15 +613,25 @@ router.post("/media/upload", (req, res, next) => {
   });
 }, asyncHandler(async (req, res) => {
   if (!req.file) throw new HttpError(400, "No image file was uploaded.");
-  const url = `/uploads/${req.file.filename}`;
-  const originalName = String(req.file.originalname || "").slice(0, 200);
-  const inserted = await query(
-    `insert into media (filename, original_name, url, mime_type, size_bytes, uploaded_by)
-     values ($1, $2, $3, $4, $5, $6) returning *`,
-    [req.file.filename, originalName, url, req.file.mimetype, req.file.size, req.admin.id]
-  );
-  await logActivity(req.admin.id, "upload", "media", inserted.rows[0].id, `Uploaded image “${originalName}”`);
-  res.status(201).json(inserted.rows[0]);
+  try {
+    if (!await matchesImageSignature(req.file.path, req.file.mimetype)) {
+      throw new HttpError(400, "The file contents do not match the declared image type.");
+    }
+    const url = `/uploads/${req.file.filename}`;
+    const originalName = String(req.file.originalname || "").slice(0, 200);
+    const inserted = await query(
+      `insert into media (filename, original_name, url, mime_type, size_bytes, uploaded_by)
+       values ($1, $2, $3, $4, $5, $6) returning *`,
+      [req.file.filename, originalName, url, req.file.mimetype, req.file.size, req.admin.id]
+    );
+    await logActivity(req.admin.id, "upload", "media", inserted.rows[0].id, `Uploaded image “${originalName}”`);
+    res.status(201).json(inserted.rows[0]);
+  } catch (err) {
+    await fs.promises.unlink(req.file.path).catch((unlinkError) => {
+      if (unlinkError.code !== "ENOENT") console.error("[upload] could not remove rejected file:", unlinkError.message);
+    });
+    throw err;
+  }
 }));
 
 router.delete("/media/:id", asyncHandler(async (req, res) => {

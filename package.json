@@ -10,6 +10,7 @@
     "dev": "vite",
     "dev:server": "node --watch server/index.js",
     "build": "vite build",
+    "test": "node --experimental-test-module-mocks --test",
     "seed": "node server/seed.js",
     "seed:force": "node server/seed.js --force"
   },
