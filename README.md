@@ -34,7 +34,7 @@ The public site (`/`, `/gallery.html`, `/news.html`) is a React single-page app 
 
 ## Requirements
 
-- Node.js **20.19+** (or 22.12+) — required by Vite 8
+- Node.js **22.12+** — required by Vite 8 and `@vercel/blob` 3
 - A PostgreSQL database (hosted Neon by default; any Postgres 14+ works).
   The connection uses TLS verification — set `sslmode=verify-full` in
   `DATABASE_URL` (or `DATABASE_SSL=false` for a local server without TLS).
