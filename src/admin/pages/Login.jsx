@@ -1,8 +1,9 @@
 /* Admin login screen. */
 import { useEffect, useRef, useState } from "react";
 import { api } from "../services/api.js";
-import { t } from "../i18n/index.js";
+import { adminLang, adminLangSwitch, t } from "../i18n/index.js";
 import Icon from "../components/Icon.jsx";
+import { EnglishFlag, KhmerFlag } from "../../components/CountryFlags.jsx";
 
 export default function Login({ notice = "", onSuccess }) {
   const [username, setUsername] = useState("");
@@ -102,16 +103,29 @@ export default function Login({ notice = "", onSuccess }) {
   return (
     <div className="login-shell">
       <div className="login-page">
-        <div className="login-country-flag" role="img" aria-label="Cambodia flag">
-          <svg viewBox="0 0 30 20" aria-hidden="true">
-            <rect width="30" height="20" fill="#032ea1" />
-            <rect y="5" width="30" height="10" fill="#e00025" />
-            <g fill="#fff">
-              <path d="M10.8 13.2h8.4v-.6h-.8V9.4l-1.2-1.1V6.8h-.9v1.3h-3.6V6.8h-.9v1.5l-1.2 1.1v3.2h-.8z" />
-              <rect x="9.6" y="11.5" width=".9" height="1.7" />
-              <rect x="19.5" y="11.5" width=".9" height="1.7" />
-            </g>
-          </svg>
+        <div className="login-language-switch" role="group" aria-label={t("Language")}>
+          <button
+            type="button"
+            className="login-language-option"
+            data-lang="km"
+            aria-label="ភាសាខ្មែរ"
+            title="ភាសាខ្មែរ"
+            aria-pressed={adminLang === "km"}
+            onClick={() => adminLangSwitch("km")}
+          >
+            <KhmerFlag />
+          </button>
+          <button
+            type="button"
+            className="login-language-option"
+            data-lang="en"
+            aria-label="English"
+            title="English"
+            aria-pressed={adminLang === "en"}
+            onClick={() => adminLangSwitch("en")}
+          >
+            <EnglishFlag />
+          </button>
         </div>
         <section className="login-art">
           <div className="login-art-top">

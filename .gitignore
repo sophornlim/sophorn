@@ -25,3 +25,6 @@ Thumbs.db
 # editor
 .idea/
 *.swp
+
+# local UI verification artifacts
+.ux-verification/

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { STORE, writeLangCookie } from "../lib/content.js";
+import { EnglishFlag, KhmerFlag } from "./CountryFlags.jsx";
 
 const NAV_LINKS = [
   { id: "top", label: "Home" },
@@ -439,15 +440,7 @@ export default function SiteHeader({ lang, page, t }) {
             className="grid h-[1.65rem] w-[2.05rem] cursor-pointer place-items-center rounded-full border-0 bg-transparent p-0 opacity-40 transition duration-200 hover:-translate-y-px hover:opacity-80 aria-pressed:opacity-100 aria-pressed:shadow-[0_0_0_2px_rgba(194,65,12,.65)] max-[1320px]:min-[961px]:w-[1.9rem]"
             onClick={() => switchLang("km")}
           >
-            <svg viewBox="0 0 30 20" aria-hidden="true" className="block h-[1.05rem] w-[1.55rem] overflow-hidden rounded-[.18rem] shadow-[0_0_0_1px_rgba(0,0,0,.1)]">
-              <rect width="30" height="20" fill="#032ea1" />
-              <rect y="5" width="30" height="10" fill="#e00025" />
-              <g fill="#fff">
-                <path d="M10.8 13.2h8.4v-.6h-.8V9.4l-1.2-1.1V6.8h-.9v1.3h-3.6V6.8h-.9v1.5l-1.2 1.1v3.2h-.8z" />
-                <rect x="9.6" y="11.5" width=".9" height="1.7" />
-                <rect x="19.5" y="11.5" width=".9" height="1.7" />
-              </g>
-            </svg>
+            <KhmerFlag className="block h-[1.05rem] w-[1.55rem] overflow-hidden rounded-[.18rem] shadow-[0_0_0_1px_rgba(0,0,0,.1)]" />
           </button>
           <button
             type="button"
@@ -458,13 +451,7 @@ export default function SiteHeader({ lang, page, t }) {
             className="grid h-[1.65rem] w-[2.05rem] cursor-pointer place-items-center rounded-full border-0 bg-transparent p-0 opacity-40 transition duration-200 hover:-translate-y-px hover:opacity-80 aria-pressed:opacity-100 aria-pressed:shadow-[0_0_0_2px_rgba(194,65,12,.65)] max-[1320px]:min-[961px]:w-[1.9rem]"
             onClick={() => switchLang("en")}
           >
-            <svg viewBox="0 0 60 40" aria-hidden="true" className="block h-[1.05rem] w-[1.55rem] overflow-hidden rounded-[.18rem] shadow-[0_0_0_1px_rgba(0,0,0,.1)]">
-              <rect width="60" height="40" fill="#012169" />
-              <path d="M0 0l60 40M60 0L0 40" stroke="#fff" strokeWidth="8" />
-              <path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" strokeWidth="4" />
-              <path d="M30 0v40M0 20h60" stroke="#fff" strokeWidth="13" />
-              <path d="M30 0v40M0 20h60" stroke="#c8102e" strokeWidth="7" />
-            </svg>
+            <EnglishFlag className="block h-[1.05rem] w-[1.55rem] overflow-hidden rounded-[.18rem] shadow-[0_0_0_1px_rgba(0,0,0,.1)]" />
           </button>
         </div>
 
