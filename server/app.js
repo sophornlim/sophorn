@@ -55,7 +55,7 @@ function errorPage(status, message) {
 <title>${status} · Sophorn Lim</title>
 <link rel="icon" type="image/png" href="/logo/logo.png">
 <style>
-  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f5f5f7;color:#111;font:400 17px/1.6 Ubuntu,sans-serif;padding:24px;text-align:center}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F7F5F0;color:#111;font:400 17px/1.6 Ubuntu,sans-serif;padding:24px;text-align:center}
   main{max-width:520px}
   img{width:72px;height:72px;object-fit:contain;margin-bottom:18px}
   h1{font-size:44px;line-height:1.1;margin:0 0 10px;letter-spacing:-.02em}

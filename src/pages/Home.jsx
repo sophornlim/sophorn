@@ -242,7 +242,7 @@ export default function Home({ content, lang, t }) {
                 <h3 className="m-0 mb-4 font-display text-[1.1rem] font-medium tracking-[-.01em]">{grp.title}</h3>
                 <div className="stack flex flex-wrap gap-2">
                   {(grp.items || []).filter((it) => it.name).map((it, ii) => (
-                    <span key={it.id ?? ii} className="rounded-full border border-black/[.13] bg-[rgba(255,250,250,.88)] px-[.85rem] py-[.48rem] text-[.84rem]/[1.2] text-[var(--steel)]">
+                    <span key={it.id ?? ii} className="rounded-full border border-black/[.13] bg-[rgba(247,245,240,.88)] px-[.85rem] py-[.48rem] text-[.84rem]/[1.2] text-[var(--steel)]">
                       {it.name}
                     </span>
                   ))}
