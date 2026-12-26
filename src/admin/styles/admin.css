@@ -7,8 +7,8 @@
 @font-face { font-family: "AKbalthom KhmerLight"; src: url("../../assets/fonts/AKBalthom%20KhmerLight.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
 
 :root {
-  --bg: #F7F5F0;
-  --milk-sheen: radial-gradient(ellipse at 12% -10%, rgba(255, 255, 255, .9), transparent 58%), radial-gradient(ellipse at 95% 35%, rgba(255, 253, 247, .58), transparent 62%);
+  --bg: #F8F8FF;
+  --milk-sheen: radial-gradient(ellipse at 12% -10%, rgba(255, 255, 255, .9), transparent 58%), radial-gradient(ellipse at 95% 35%, rgba(242, 242, 255, .6), transparent 62%);
   --panel: #ffffff;
   --ink: #1b1915;
   --muted: #6f6a61;

@@ -86,7 +86,7 @@
   position: sticky; top: 0; z-index: 30;
   display: flex; align-items: center; gap: 12px;
   padding: 0 28px; height: 62px;
-  background: rgba(247, 245, 240, 0.92); backdrop-filter: blur(10px);
+  background: rgba(230, 231, 238, 0.92); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
 .menu-toggle { display: none; }
